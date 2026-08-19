@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16A34A" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Hexágono / Emblema Tech -->
+  <g filter="url(#shadow)">
+    <polygon points="250,30 430,130 430,370 250,470 70,370 70,130" fill="none" stroke="url(#grad1)" stroke-width="12" stroke-linejoin="round"/>
+    <polygon points="250,55 410,147 410,353 250,445 90,353 90,147" fill="#0F172A" opacity="0.95"/>
+  </g>
+
+  <!-- Icono de Conectividad / Cohete / Eficiencia -->
+  <g transform="translate(250, 165)">
+    <!-- Circulo Central -->
+    <circle cx="0" cy="0" r="42" fill="url(#grad1)" />
+    <!-- Rayos / Conexiones -->
+    <path d="M -25 -25 L -55 -55 M 25 -25 L 55 -55 M -25 25 L -55 55 M 25 25 L 55 55" stroke="url(#grad2)" stroke-width="8" stroke-linecap="round" />
+    <circle cx="-55" cy="-55" r="10" fill="#38BDF8"/>
+    <circle cx="55" cy="-55" r="10" fill="#10B981"/>
+    <circle cx="-55" cy="55" r="10" fill="#10B981"/>
+    <circle cx="55" cy="55" r="10" fill="#38BDF8"/>
+    <!-- Ícono Check central -->
+    <path d="M -14 2 L -4 12 L 16 -8" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Texto Principal: MEJORA -->
+  <text x="250" y="275" font-family="'DM Sans', 'Inter', system-ui, sans-serif" font-weight="900" font-size="34" letter-spacing="3" fill="#FFFFFF" text-anchor="middle">
+    MEJORA
+  </text>
+  
+  <!-- Texto Secundario: KIT DIGITAL -->
+  <text x="250" y="320" font-family="'DM Sans', 'Inter', system-ui, sans-serif" font-weight="900" font-size="36" letter-spacing="2" fill="url(#grad2)" text-anchor="middle">
+    KIT DIGITAL
+  </text>
+
+  <!-- Límite Divisor -->
+  <line x1="140" y1="345" x2="360" y2="345" stroke="#334155" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Badge Inferior: AGENTE DIGITALIZADOR -->
+  <text x="250" y="375" font-family="'DM Sans', 'Inter', system-ui, sans-serif" font-weight="800" font-size="16" letter-spacing="3" fill="#94A3B8" text-anchor="middle">
+    AGENTE DIGITALIZADOR
+  </text>
+  <text x="250" y="402" font-family="'DM Sans', 'Inter', system-ui, sans-serif" font-weight="800" font-size="18" letter-spacing="4" fill="#34D399" text-anchor="middle">
+    ADHERIDO
+  </text>
+</svg>
