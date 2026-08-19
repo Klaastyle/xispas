@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xispas | Instalaciones Eléctricas, Energía Solar y Aerotermia en Cataluña</title>
+    <meta name="description" content="Xispas es tu empresa especialista en instalaciones eléctricas, boletines oficiales, reparación de placas solares, aerotermia y servicio técnico 24/7 en Sant Celoni y toda Cataluña. Pide tu presupuesto sin compromiso.">
+    <!-- Meta tags de accesibilidad y SEO -->
+    <meta name="theme-color" content="#052E16">
+    <link rel="canonical" href="https://xispascat.com/">
+
+    <!-- Google Fonts: Inter para alta legibilidad -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        brandGreen: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                            950: '#052e16',
+                        },
+                        brandBlue: {
+                            50: '#f0f9ff',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#1d70b8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Estilos de mejora para accesibilidad y foco visible acorde al verde corporativo */
+        :focus-visible {
+            outline: 3px solid #16A34A !important;
+            outline-offset: 2px !important;
+        }
+        /* Garantizar reducción de movimiento si el usuario lo prefiere */
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto !important;
+            }
+            *, ::before, ::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- ENLACE DE SALTO AL CONTENIDO PRINCIPAL (WCAG 9.2.4.1) -->
+    <a href="#main-content" 
+       class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-6 focus:py-3 focus:bg-emerald-950 focus:text-emerald-400 focus:font-extrabold focus:rounded-lg focus:shadow-2xl focus:ring-4 focus:ring-emerald-400 focus:outline-none">
+        Saltar al contenido principal
+    </a>
+
+    <!-- HEADER Y NAVEGACIÓN PRINCIPAL -->
+    <header class="bg-slate-950 text-white sticky top-0 z-40 shadow-lg border-b border-emerald-900/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-24 md:h-28">
+                
+                <!-- LOGOTIPO ACCESIBLE DESTACADO Y MÁS GRANDE -->
+                <a href="#" class="flex items-center gap-3 rounded-2xl p-1 hover:opacity-95 transition focus:ring-2 focus:ring-emerald-400 focus:outline-none" aria-label="Xispas - Energía y Sostenibilidad - Página de Inicio">
+                    <div class="bg-white px-4 py-2.5 rounded-2xl shadow-md border border-slate-100 flex items-center justify-center">
+                        <img src="logo.png" alt="Xispas - Energía y Sostenibilidad" class="h-12 sm:h-16 md:h-20 w-auto">
+                    </div>
+                </a>
+
+                <!-- NAVEGACIÓN ESCRITORIO -->
+                <nav class="hidden md:flex items-center gap-8" aria-label="Navegación principal">
+                    <ul class="flex items-center gap-6 text-sm font-bold tracking-wide">
+                        <li>
+                            <a href="index.html" class="text-emerald-400 transition rounded px-2 py-1 focus:ring-2 focus:ring-emerald-400 focus:outline-none" aria-current="page">Inicio</a>
+                        </li>
+                        <li>
+                            <a href="sobre-nosotros.html" class="text-slate-200 hover:text-emerald-400 transition rounded px-2 py-1 focus:ring-2 focus:ring-emerald-400 focus:outline-none">Sobre Nosotros</a>
+                        </li>
+                        <li class="relative group">
+                            <a href="servicios.html" class="text-slate-200 hover:text-emerald-400 transition inline-flex items-center gap-1 rounded px-2 py-1 focus:ring-2 focus:ring-emerald-400 focus:outline-none">
+                                <span>Servicios</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </a>
+                            <div class="absolute left-0 top-full hidden group-hover:block w-72 bg-slate-900 border border-slate-800 rounded-xl shadow-2xl py-2 z-50">
+                                <a href="servicios.html" class="block px-4 py-2 text-xs font-extrabold text-emerald-400 hover:bg-slate-800">Ver Todos los Servicios</a>
+                                <div class="border-t border-slate-800 my-1"></div>
+                                <a href="services/electricidad-y-reparaciones.html" class="block px-4 py-2 text-sm text-slate-200 hover:text-emerald-400 hover:bg-slate-800">Electricidad y Reparaciones</a>
+                                <a href="services/reparacion-de-placas-solares.html" class="block px-4 py-2 text-sm text-slate-200 hover:text-emerald-400 hover:bg-slate-800">Reparación de Placas Solares</a>
+                                <a href="services/instalacion-de-aerotermia.html" class="block px-4 py-2 text-sm text-slate-200 hover:text-emerald-400 hover:bg-slate-800">Instalación de Aerotermia</a>
+                                <a href="services/sistemas-de-agua-caliente-sanitaria-acs.html" class="block px-4 py-2 text-sm text-slate-200 hover:text-emerald-400 hover:bg-slate-800">Agua Caliente Sanitaria (ACS)</a>
+                                <a href="services/mantenimiento-fotovoltaico.html" class="block px-4 py-2 text-sm text-slate-200 hover:text-emerald-400 hover:bg-slate-800">Mantenimiento Fotovoltaico</a>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="blog.html" class="text-slate-200 hover:text-emerald-400 transition rounded px-2 py-1 focus:ring-2 focus:ring-emerald-400 focus:outline-none">Blog</a>
+                        </li>
+                        <li>
+                            <a href="faqs.html" class="text-slate-200 hover:text-emerald-400 transition rounded px-2 py-1 focus:ring-2 focus:ring-emerald-400 focus:outline-none">FAQs</a>
+                        </li>
+                        <li>
+                            <a href="contacto.html" class="text-slate-200 hover:text-emerald-400 transition rounded px-2 py-1 focus:ring-2 focus:ring-emerald-400 focus:outline-none">Contacto</a>
+                        </li>
+                    </ul>
+
+                    <!-- BOTÓN DE LLAMADA DIRECTA ACCESIBLE (VERDE CORPORATIVO) -->
+                    <a href="tel:+34686227050" 
+                       class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-5 py-3 rounded-xl shadow-lg shadow-emerald-950/40 transition focus:ring-2 focus:ring-emerald-400 focus:ring-offset-2 focus:ring-offset-slate-950 focus:outline-none"
+                       aria-label="Llamar directamente a Xispas al teléfono 686 22 70 50">
+                        <svg class="w-5 h-5 shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                        </svg>
+                        <span>+34 686 22 70 50</span>
+                    </a>
+                </nav>
+
+                <!-- BOTÓN MENÚ MÓVIL -->
+                <button id="mobile-menu-btn" 
+                        type="button" 
+                        class="md:hidden inline-flex items-center justify-center p-2.5 rounded-lg text-slate-200 hover:text-emerald-400 hover:bg-slate-900 focus:ring-2 focus:ring-emerald-400 focus:outline-none" 
+                        aria-expanded="false" 
+                        aria-controls="mobile-menu" 
+                        aria-label="Abrir menú de navegación">
+                    <svg id="menu-open-icon" class="w-8 h-8" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                    <svg id="menu-close-icon" class="w-8 h-8 hidden" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- MENÚ MÓVIL DESPLEGABLE -->
+        <nav id="mobile-menu" class="hidden md:hidden bg-slate-950 border-t border-slate-900 px-4 pt-3 pb-6 space-y-3" aria-label="Navegación móvil">
+            <ul class="space-y-2 text-base font-semibold">
+                <li>
+                    <a href="index.html" class="mobile-nav-link block px-3 py-2.5 rounded-md text-emerald-400 font-bold bg-slate-900 focus:ring-2 focus:ring-emerald-400 focus:outline-none">Inicio</a>
+                </li>
+                <li>
+                    <a href="sobre-nosotros.html" class="mobile-nav-link block px-3 py-2.5 rounded-md text-slate-200 hover:text-emerald-400 hover:bg-slate-900 focus:ring-2 focus:ring-emerald-400 focus:outline-none">Sobre Nosotros</a>
+                </li>
+                <li>
+                    <a href="servicios.html" class="mobile-nav-link block px-3 py-2.5 rounded-md text-slate-200 hover:text-emerald-400 hover:bg-slate-900 focus:ring-2 focus:ring-emerald-400 focus:outline-none">Todos los Servicios</a>
+                </li>
+                <li class="pl-4 space-y-1 border-l-2 border-slate-800 my-1 text-sm">
+                    <a href="services/electricidad-y-reparaciones.html" class="mobile-nav-link block px-3 py-1.5 rounded text-slate-300 hover:text-emerald-400">Electricidad y Reparaciones</a>
+                    <a href="services/reparacion-de-placas-solares.html" class="mobile-nav-link block px-3 py-1.5 rounded text-slate-300 hover:text-emerald-400">Reparación de Placas Solares</a>
+                    <a href="services/instalacion-de-aerotermia.html" class="mobile-nav-link block px-3 py-1.5 rounded text-slate-300 hover:text-emerald-400">Instalación de Aerotermia</a>
+                    <a href="services/sistemas-de-agua-caliente-sanitaria-acs.html" class="mobile-nav-link block px-3 py-1.5 rounded text-slate-300 hover:text-emerald-400">Agua Caliente Sanitaria (ACS)</a>
+                    <a href="services/mantenimiento-fotovoltaico.html" class="mobile-nav-link block px-3 py-1.5 rounded text-slate-300 hover:text-emerald-400">Mantenimiento Fotovoltaico</a>
+                </li>
+                <li>
+                    <a href="blog.html" class="mobile-nav-link block px-3 py-2.5 rounded-md text-slate-200 hover:text-emerald-400 hover:bg-slate-900 focus:ring-2 focus:ring-emerald-400 focus:outline-none">Blog</a>
+                </li>
+                <li>
+                    <a href="faqs.html" class="mobile-nav-link block px-3 py-2.5 rounded-md text-slate-200 hover:text-emerald-400 hover:bg-slate-900 focus:ring-2 focus:ring-emerald-400 focus:outline-none">FAQs</a>
+                </li>
+                <li>
+                    <a href="contacto.html" class="mobile-nav-link block px-3 py-2.5 rounded-md text-slate-200 hover:text-emerald-400 hover:bg-slate-900 focus:ring-2 focus:ring-emerald-400 focus:outline-none">Contacto</a>
+                </li>
+            </ul>
+            <div class="pt-3 border-t border-slate-900">
+                <a href="tel:+34686227050" 
+                   class="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-4 py-3.5 rounded-xl shadow-lg focus:ring-2 focus:ring-emerald-400 focus:outline-none"
+                   aria-label="Llamar directamente a Xispas al 686 22 70 50">
+                    <svg class="w-5 h-5 shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                    </svg>
+                    <span>Llamar al +34 686 22 70 50</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main id="main-content" class="grow">
+
+        <!-- 1. HERO SECTION (CON GRADIENTE VERDE SOSTENIBILIDAD Y AZUL ELÉCTRICO) -->
+        <section id="inicio" class="relative bg-gradient-to-br from-slate-950 via-slate-900 to-emerald-950/60 text-white py-16 md:py-24 overflow-hidden border-b border-emerald-900/30">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="max-w-3xl">
+                    <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 mb-6">
+                        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" aria-hidden="true"></span>
+                        Instaladores Autorizados en Cataluña
+                    </span>
+                    
+                    <!-- H1 ÚNICO (WCAG 9.1.3.1) -->
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight mb-6">
+                        Expertos en Instalaciones Eléctricas, <span class="text-emerald-400">Energía Solar</span> y <span class="text-sky-400">Aerotermia</span> en Cataluña
+                    </h1>
+                    
+                    <p class="text-lg sm:text-xl text-slate-300 leading-relaxed mb-8">
+                        Soluciones energéticas sostenibles, mantenimiento técnico especializado y servicio de urgencias 24/7 en Sant Celoni y toda Cataluña. Reduzca hasta un 70% su consumo eléctrico con la máxima garantía profesional.
+                    </p>
+
+                    <!-- CTAs ACCESIBLES -->
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="contacto.html" 
+                           class="bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-lg px-8 py-4 rounded-xl shadow-xl shadow-emerald-950/50 transition inline-flex items-center justify-center gap-3 focus:ring-4 focus:ring-emerald-400 focus:outline-none"
+                           aria-label="Solicitar presupuesto gratuito para instalaciones eléctricas o solares">
+                            <span>Solicitar Presupuesto Gratuito</span>
+                            <svg class="w-5 h-5" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                            </svg>
+                        </a>
+                        <a href="servicios.html" 
+                           class="bg-slate-900/80 hover:bg-slate-800 border-2 border-emerald-700/60 text-emerald-300 font-bold text-lg px-8 py-4 rounded-xl shadow transition inline-flex items-center justify-center gap-2 focus:ring-4 focus:ring-emerald-400 focus:outline-none"
+                           aria-label="Ver todos los servicios de climatización y eficiencia energética">
+                            <span>Ver Servicios de Climatización</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- DESTACADOS DE CONFIANZA -->
+                <div class="mt-16 grid grid-cols-1 sm:grid-cols-3 gap-6 pt-10 border-t border-emerald-900/40">
+                    <div class="flex items-center gap-4">
+                        <div class="p-3.5 bg-emerald-950/80 rounded-xl text-emerald-400 border border-emerald-800 shrink-0">
+                            <svg class="w-7 h-7" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="font-extrabold text-white text-lg">+15 Años de Experiencia</p>
+                            <p class="text-sm text-slate-400">Instaladores oficiales homologados</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="p-3.5 bg-sky-950/80 rounded-xl text-sky-400 border border-sky-800 shrink-0">
+                            <svg class="w-7 h-7" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="font-extrabold text-white text-lg">Urgencias Eléctricas 24/7</p>
+                            <p class="text-sm text-slate-400">Atención rápida y diagnósticos en sitio</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="p-3.5 bg-emerald-950/80 rounded-xl text-emerald-400 border border-emerald-800 shrink-0">
+                            <svg class="w-7 h-7" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="font-extrabold text-white text-lg">Máximo Ahorro Energético</p>
+                            <p class="text-sm text-slate-400">Proyectos llave en mano a medida</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. SECCIÓN DE SERVICIOS PRINCIPALES (H2 Y TARJETAS H3) -->
+        <section id="servicios" class="py-16 md:py-24 bg-slate-50 text-slate-900">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <!-- ENCABEZADO H2 -->
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-950 tracking-tight mb-4">
+                        Soluciones Integrales de <span class="text-emerald-700">Eficiencia Energética</span>
+                    </h2>
+                    <p class="text-lg text-slate-700 leading-relaxed mb-6">
+                        Ofrecemos servicios técnicos especializados para hogares, comunidades de vecinos y empresas en Cataluña, garantizando máxima seguridad y cumplimiento normativo.
+                    </p>
+                    <a href="servicios.html" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold px-6 py-3 rounded-xl shadow transition">
+                        <span>Ver Todos los Servicios</span>
+                        <svg class="w-4 h-4" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- TARJETA 1: PLACAS SOLARES -->
+                    <article class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200 flex flex-col justify-between hover:shadow-md transition">
+                        <div>
+                            <div class="w-14 h-14 bg-sky-100 text-sky-800 rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-950 mb-3">
+                                Reparación y Mantenimiento de Placas Solares
+                            </h3>
+                            <p class="text-slate-700 leading-relaxed mb-6">
+                                Optimización del rendimiento en instalaciones fotovoltaicas residenciales e industriales. Sustitución de inversores defectuosos, limpieza técnica y diagnóstico completo de averías.
+                            </p>
+                        </div>
+                        <div>
+                            <a href="services/reparacion-de-placas-solares.html" 
+                               class="inline-flex items-center gap-2 text-sky-700 font-bold hover:text-sky-900 underline focus:ring-2 focus:ring-sky-600 focus:outline-none rounded p-1"
+                               aria-label="Ver detalles del servicio de reparación y mantenimiento de placas solares">
+                                <span>Ver detalles de placas solares</span>
+                                <svg class="w-4 h-4 shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- TARJETA 2: AEROTERMIA -->
+                    <article class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200 flex flex-col justify-between hover:shadow-md transition">
+                        <div>
+                            <div class="w-14 h-14 bg-emerald-100 text-emerald-800 rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-950 mb-3">
+                                Instalación de Sistemas de Aerotermia
+                            </h3>
+                            <p class="text-slate-700 leading-relaxed mb-6">
+                                Climatización ecológica mediante bombas de calor aire-agua para calefacción, aire acondicionado y agua caliente. Reduzca la huella de carbono y ahorre hasta un 75% en calefacción.
+                            </p>
+                        </div>
+                        <div>
+                            <a href="services/instalacion-de-aerotermia.html" 
+                               class="inline-flex items-center gap-2 text-emerald-700 font-bold hover:text-emerald-900 underline focus:ring-2 focus:ring-emerald-600 focus:outline-none rounded p-1"
+                               aria-label="Ver detalles del servicio de instalación de sistemas de aerotermia">
+                                <span>Ver detalles de aerotermia</span>
+                                <svg class="w-4 h-4 shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- TARJETA 3: INSTALACIONES ELÉCTRICAS -->
+                    <article class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200 flex flex-col justify-between hover:shadow-md transition">
+                        <div>
+                            <div class="w-14 h-14 bg-blue-100 text-blue-800 rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-950 mb-3">
+                                Instalaciones Eléctricas y Boletines
+                            </h3>
+                            <p class="text-slate-700 leading-relaxed mb-6">
+                                Montaje de cuadros eléctricos, reformas integrales de cableado, aumentos de potencia y emisión urgente de Boletines Eléctricos Oficiales (CIE) legalizados en Cataluña.
+                            </p>
+                        </div>
+                        <div>
+                            <a href="services/electricidad-y-reparaciones.html" 
+                               class="inline-flex items-center gap-2 text-blue-700 font-bold hover:text-blue-900 underline focus:ring-2 focus:ring-blue-600 focus:outline-none rounded p-1"
+                               aria-label="Ver detalles de instalaciones eléctricas y boletines oficiales">
+                                <span>Ver detalles de electricidad</span>
+                                <svg class="w-4 h-4 shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- TARJETA 4: AGUA CALIENTE ACS -->
+                    <article class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200 flex flex-col justify-between hover:shadow-md transition">
+                        <div>
+                            <div class="w-14 h-14 bg-teal-100 text-teal-800 rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-950 mb-3">
+                                Sistemas de Agua Caliente Sanitaria (ACS)
+                            </h3>
+                            <p class="text-slate-700 leading-relaxed mb-6">
+                                Instalación y renovación de interacumuladores, termos eléctricos de alta eficiencia y colectores solares térmicos para garantizar suministro ininterrumpido de agua caliente.
+                            </p>
+                        </div>
+                        <div>
+                            <a href="services/sistemas-de-agua-caliente-sanitaria-acs.html" 
+                               class="inline-flex items-center gap-2 text-teal-700 font-bold hover:text-teal-900 underline focus:ring-2 focus:ring-teal-600 focus:outline-none rounded p-1"
+                               aria-label="Ver detalles de agua caliente sanitaria ACS">
+                                <span>Ver detalles de ACS</span>
+                                <svg class="w-4 h-4 shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- TARJETA 5: MANTENIMIENTO FOTOVOLTAICO -->
+                    <article class="bg-white rounded-2xl p-8 shadow-sm border border-amber-200 flex flex-col justify-between hover:shadow-md transition">
+                        <div>
+                            <div class="w-14 h-14 bg-amber-100 text-amber-800 rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-950 mb-3">
+                                Mantenimiento Fotovoltaico Anual
+                            </h3>
+                            <p class="text-slate-700 leading-relaxed mb-6">
+                                Revisiones periódicas, termografía infrarroja, limpieza con agua osmotizada y monitorización constante para garantizar el máximo rendimiento solar todo el año.
+                            </p>
+                        </div>
+                        <div>
+                            <a href="services/mantenimiento-fotovoltaico.html" 
+                               class="inline-flex items-center gap-2 text-amber-700 font-bold hover:text-amber-900 underline focus:ring-2 focus:ring-amber-600 focus:outline-none rounded p-1"
+                               aria-label="Ver detalles de mantenimiento fotovoltaico">
+                                <span>Ver detalles de mantenimiento</span>
+                                <svg class="w-4 h-4 shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- TARJETA 5: URGENCIAS 24/7 (ROSE) -->
+                    <article class="bg-white rounded-2xl p-8 shadow-sm border border-rose-200 flex flex-col justify-between hover:shadow-md transition md:col-span-2 lg:col-span-1">
+                        <div>
+                            <div class="w-14 h-14 bg-rose-100 text-rose-800 rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-950 mb-3">
+                                Servicio Técnico de Urgencias Eléctricas 24/7
+                            </h3>
+                            <p class="text-slate-700 leading-relaxed mb-6">
+                                Atención prioritaria e inmediata ante cortocircuitos, saltos constantes de diferencial, averías de potencia y fallos eléctricos críticos en Sant Celoni y comarcas limítrofes.
+                            </p>
+                        </div>
+                        <div>
+                            <a href="tel:+34686227050" 
+                               class="inline-flex items-center gap-2 text-rose-700 font-bold hover:text-rose-900 underline focus:ring-2 focus:ring-rose-600 focus:outline-none rounded p-1"
+                               aria-label="Llamar inmediatamente al servicio técnico de urgencias eléctricas 24/7 al 686 22 70 50">
+                                <span>Llamar a urgencias eléctricas 24/7</span>
+                                <svg class="w-4 h-4 shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. POR QUÉ ELEGIRNOS / PROPUESTA DE VALOR -->
+        <section id="sobre-nosotros" class="py-16 md:py-24 bg-white text-slate-900 border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="max-w-3xl mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-950 tracking-tight mb-4">
+                        ¿Por Qué Confiar en Xispas?
+                    </h2>
+                    <p class="text-lg text-slate-700 leading-relaxed mb-6">
+                        Nos avala el compromiso con la excelencia técnica, la transparencia presupuestaria y un trato cercano para resolver cualquier necesidad eléctrica o climática.
+                    </p>
+                    <a href="sobre-nosotros.html" class="inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold px-6 py-3 rounded-xl transition shadow">
+                        <span>Conocer Más Sobre Nosotros</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <div class="p-8 bg-emerald-50/40 rounded-2xl border border-emerald-100">
+                        <div class="w-12 h-12 bg-emerald-600 text-white font-black text-xl rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
+                            01
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-950 mb-3">
+                            Técnicos Certificados y Homologados
+                        </h3>
+                        <p class="text-slate-700 leading-relaxed">
+                            Contamos con carné de instalador autorizado por la Generalitat de Catalunya. Cada trabajo cumple estrictamente con el Reglamento Electrotécnico para Baja Tensión (REBT).
+                        </p>
+                    </div>
+
+                    <div class="p-8 bg-emerald-50/40 rounded-2xl border border-emerald-100">
+                        <div class="w-12 h-12 bg-emerald-600 text-white font-black text-xl rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
+                            02
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-950 mb-3">
+                            Respuesta Rápida y Urgencias 24h
+                        </h3>
+                        <p class="text-slate-700 leading-relaxed">
+                            Desplazamiento ágil en Sant Celoni, Vallès Oriental y área metropolitana de Barcelona para resolver incidencias sin demoras ni interrupciones prolongadas.
+                        </p>
+                    </div>
+
+                    <div class="p-8 bg-emerald-50/40 rounded-2xl border border-emerald-100">
+                        <div class="w-12 h-12 bg-emerald-600 text-white font-black text-xl rounded-xl flex items-center justify-center mb-6" aria-hidden="true">
+                            03
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-950 mb-3">
+                            Máximo Ahorro y Eficiencia Garantizada
+                        </h3>
+                        <p class="text-slate-700 leading-relaxed">
+                            Diseñamos cada proyecto para maximizar la eficiencia energética, asesorando en subvenciones y consiguiendo una amortización rápida de tu inversión.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. FORMULARIO DE CONTACTO ACCESIBLE -->
+        <section id="contacto" class="py-16 md:py-24 bg-slate-950 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                    
+                    <!-- INFORMACIÓN DE CONTACTO -->
+                    <div class="lg:col-span-5">
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-6">
+                            Pide tu Presupuesto sin Compromiso
+                        </h2>
+                        <p class="text-lg text-slate-300 leading-relaxed mb-8">
+                            Déjanos tus datos y un técnico especialista evaluará tu proyecto para ofrecerte la mejor solución energética.
+                        </p>
+
+                        <div class="space-y-6">
+                            <!-- DIRECCIÓN -->
+                            <div class="flex items-start gap-4">
+                                <div class="p-3.5 bg-slate-900 rounded-xl text-emerald-400 border border-slate-800 shrink-0" aria-hidden="true">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-white text-base">Dirección Física</p>
+                                    <address class="not-italic text-slate-300">
+                                        C/ Sant Josep 64-66<br>
+                                        08470 Sant Celoni, Barcelona
+                                    </address>
+                                </div>
+                            </div>
+
+                            <!-- TELÉFONO -->
+                            <div class="flex items-start gap-4">
+                                <div class="p-3.5 bg-slate-900 rounded-xl text-emerald-400 border border-slate-800 shrink-0" aria-hidden="true">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-white text-base">Teléfono de Atención</p>
+                                    <a href="tel:+34686227050" class="text-emerald-400 hover:underline font-bold text-lg focus:ring-2 focus:ring-emerald-400 focus:outline-none rounded p-0.5" aria-label="Llamar al teléfono +34 686 22 70 50">
+                                        +34 686 22 70 50
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- EMAIL -->
+                            <div class="flex items-start gap-4">
+                                <div class="p-3.5 bg-slate-900 rounded-xl text-emerald-400 border border-slate-800 shrink-0" aria-hidden="true">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-white text-base">Correo Electrónico</p>
+                                    <a href="mailto:enricgimenob@gmail.com" class="text-emerald-400 hover:underline font-medium focus:ring-2 focus:ring-emerald-400 focus:outline-none rounded p-0.5" aria-label="Enviar correo electrónico a enricgimenob@gmail.com">
+                                        enricgimenob@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FORMULARIO DE CONTACTO -->
+                    <div class="lg:col-span-7">
+                        <div class="bg-slate-900 p-8 sm:p-10 rounded-3xl border border-slate-800 shadow-2xl">
+                            
+                            <!-- ALERTA DE ESTADO DE VALIDACIÓN (ARIA-LIVE) -->
+                            <div id="form-status" 
+                                 class="hidden p-4 mb-6 rounded-xl text-sm font-bold focus:outline-none" 
+                                 tabindex="-1" 
+                                 aria-live="polite">
+                            </div>
+
+                            <form id="contact-form" action="#" method="POST" novalidate class="space-y-6">
+                                
+                                <div>
+                                    <label for="nombre" class="block text-sm font-bold text-white mb-2">
+                                        Nombre y Apellidos <span class="text-emerald-400" aria-hidden="true">*</span>
+                                        <span class="sr-only">(campo obligatorio)</span>
+                                    </label>
+                                    <input type="text" 
+                                           id="nombre" 
+                                           name="nombre" 
+                                           required 
+                                           aria-required="true"
+                                           class="w-full px-4 py-3.5 bg-slate-950 text-white border border-slate-800 rounded-xl focus:ring-2 focus:ring-emerald-400 focus:border-emerald-400 focus:outline-none"
+                                           placeholder="Ej. María García">
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                    <div>
+                                        <label for="telefono" class="block text-sm font-bold text-white mb-2">
+                                            Teléfono <span class="text-emerald-400" aria-hidden="true">*</span>
+                                            <span class="sr-only">(campo obligatorio)</span>
+                                        </label>
+                                        <input type="tel" 
+                                               id="telefono" 
+                                               name="telefono" 
+                                               required 
+                                               aria-required="true"
+                                               class="w-full px-4 py-3.5 bg-slate-950 text-white border border-slate-800 rounded-xl focus:ring-2 focus:ring-emerald-400 focus:border-emerald-400 focus:outline-none"
+                                               placeholder="Ej. 686227050">
+                                    </div>
+
+                                    <div>
+                                        <label for="email" class="block text-sm font-bold text-white mb-2">
+                                            Email <span class="text-emerald-400" aria-hidden="true">*</span>
+                                            <span class="sr-only">(campo obligatorio)</span>
+                                        </label>
+                                        <input type="email" 
+                                               id="email" 
+                                               name="email" 
+                                               required 
+                                               aria-required="true"
+                                               class="w-full px-4 py-3.5 bg-slate-950 text-white border border-slate-800 rounded-xl focus:ring-2 focus:ring-emerald-400 focus:border-emerald-400 focus:outline-none"
+                                               placeholder="ejemplo@correo.com">
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="servicio" class="block text-sm font-bold text-white mb-2">
+                                        Tipo de Servicio <span class="text-emerald-400" aria-hidden="true">*</span>
+                                        <span class="sr-only">(campo obligatorio)</span>
+                                    </label>
+                                    <select id="servicio" 
+                                            name="servicio" 
+                                            required 
+                                            aria-required="true"
+                                            class="w-full px-4 py-3.5 bg-slate-950 text-white border border-slate-800 rounded-xl focus:ring-2 focus:ring-emerald-400 focus:border-emerald-400 focus:outline-none">
+                                        <option value="" disabled selected>Seleccione una opción</option>
+                                        <option value="placas-solares">Placas Solares / Fotovoltaica</option>
+                                        <option value="aerotermia">Sistema de Aerotermia</option>
+                                        <option value="instalacion-electrica">Instalación Eléctrica / Boletines</option>
+                                        <option value="acs">Agua Caliente Sanitaria (ACS)</option>
+                                        <option value="urgencia">Servicio Técnico de Urgencia 24/7</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="mensaje" class="block text-sm font-bold text-white mb-2">
+                                        Detalles del Proyecto o Consulta
+                                    </label>
+                                    <textarea id="mensaje" 
+                                              name="mensaje" 
+                                              rows="4" 
+                                              class="w-full px-4 py-3.5 bg-slate-950 text-white border border-slate-800 rounded-xl focus:ring-2 focus:ring-emerald-400 focus:border-emerald-400 focus:outline-none"
+                                              placeholder="Describa brevemente lo que necesita..."></textarea>
+                                </div>
+
+                                <div class="flex items-start gap-3">
+                                    <input type="checkbox" 
+                                           id="privacidad" 
+                                           name="privacidad" 
+                                           required 
+                                           aria-required="true"
+                                           class="mt-1 w-5 h-5 text-emerald-500 rounded border-slate-800 bg-slate-950 focus:ring-2 focus:ring-emerald-400 focus:outline-none">
+                                    <label for="privacidad" class="text-sm text-slate-300 leading-relaxed">
+                                        Acepto la política de privacidad y el tratamiento de mis datos para la gestión del presupuesto. <span class="text-emerald-400" aria-hidden="true">*</span>
+                                        <span class="sr-only">(campo obligatorio)</span>
+                                    </label>
+                                </div>
+
+                                <button type="submit" 
+                                        class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-lg px-8 py-4 rounded-xl shadow-xl shadow-emerald-950/60 transition focus:ring-4 focus:ring-emerald-300 focus:outline-none"
+                                        aria-label="Enviar formulario para solicitar presupuesto de instalación">
+                                    Enviar Solicitud de Presupuesto
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER REPLICADO EXACTO DE XISPASCAT.COM CON PALETA CORPORATIVA -->
+    <footer class="bg-[#0F0E0E] text-slate-300 py-16 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- BLOQUE SUPERIOR DE COLUMNAS -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 pb-12 border-b border-slate-800/80">
+                
+                <!-- COLUMNA 1: OFICINA -->
+                <div>
+                    <h3 class="text-white text-lg font-bold mb-6">Oficina</h3>
+                    <div class="space-y-3 text-slate-300 text-sm">
+                        <p class="leading-relaxed font-medium">Ei! És el C/Sant Josep 64-66 Sant Celoni</p>
+                        <p>
+                            <a href="mailto:enricgimenob@gmail.com" class="text-slate-300 hover:text-emerald-400 underline font-medium focus:ring-2 focus:ring-emerald-400 focus:outline-none rounded" aria-label="Enviar correo a enricgimenob@gmail.com">
+                                enricgimenob@gmail.com
+                            </a>
+                        </p>
+                        <p class="pt-2">
+                            <a href="tel:+34686227050" class="text-white hover:text-emerald-400 font-extrabold text-xl focus:ring-2 focus:ring-emerald-400 focus:outline-none rounded" aria-label="Llamar al teléfono +34 686 22 70 50">
+                                +34 686 22 70 50
+                            </a>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- COLUMNA 2: LINKS -->
+                <div>
+                    <h3 class="text-white text-lg font-bold mb-6">Links</h3>
+                    <ul class="space-y-3 text-sm font-medium">
+                        <li>
+                            <a href="index.html" class="text-slate-300 hover:text-emerald-400 transition focus:ring-2 focus:ring-emerald-400 focus:outline-none rounded" aria-label="Ir a Inicio">Home</a>
+                        </li>
+                        <li>
+                            <a href="servicios.html" class="text-slate-300 hover:text-emerald-400 transition focus:ring-2 focus:ring-emerald-400 focus:outline-none rounded" aria-label="Ir a Nuestros Servicios">Nuestros Servicios</a>
+                        </li>
+                        <li>
+                            <a href="sobre-nosotros.html" class="text-slate-300 hover:text-emerald-400 transition focus:ring-2 focus:ring-emerald-400 focus:outline-none rounded" aria-label="Ir a Sobre Nosotros">Sobre Nosotros</a>
+                        </li>
+                        <li>
+                            <a href="blog.html" class="text-slate-300 hover:text-emerald-400 transition focus:ring-2 focus:ring-emerald-400 focus:outline-none rounded" aria-label="Ir al Blog">Blog</a>
+                        </li>
+                        <li>
+                            <a href="faqs.html" class="text-slate-300 hover:text-emerald-400 transition focus:ring-2 focus:ring-emerald-400 focus:outline-none rounded" aria-label="Ir a Preguntas Frecuentes">FAQs</a>
+                        </li>
+                        <li>
+                            <a href="contacto.html" class="text-slate-300 hover:text-emerald-400 transition focus:ring-2 focus:ring-emerald-400 focus:outline-none rounded" aria-label="Ir a Contacto">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- COLUMNA 3: SOCIALS -->
+                <div>
+                    <h3 class="text-white text-lg font-bold mb-6">Socials</h3>
+                    <ul class="space-y-3 text-sm font-medium">
+                        <li>
+                            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-emerald-400 transition focus:ring-2 focus:ring-emerald-400 focus:outline-none rounded" aria-label="Seguir a Xispas en Facebook (se abre en nueva ventana)">Facebook</a>
+                        </li>
+                        <li>
+                            <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-emerald-400 transition focus:ring-2 focus:ring-emerald-400 focus:outline-none rounded" aria-label="Seguir a Xispas en Twitter / X (se abre en nueva ventana)">Twitter</a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-emerald-400 transition focus:ring-2 focus:ring-emerald-400 focus:outline-none rounded" aria-label="Seguir a Xispas en Instagram (se abre en nueva ventana)">Instagram</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- BLOQUE INFERIOR DE PUBLICIDAD Y COFINANCIACIÓN KIT DIGITAL -->
+            <div class="pt-12 text-center space-y-8">
+                
+                <!-- COPYRIGHT -->
+                <p class="text-sm font-medium text-slate-400">
+                    © 2026 All Rights Reserved.
+                </p>
+
+                <!-- DESARROLLADO POR + LOGO MEJORA KIT DIGITAL -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+                    <span class="text-sm font-medium text-slate-300">Sitio web desarrollado por:</span>
+                    <a href="http://mejorakitdigital.com" target="_blank" rel="noopener noreferrer" class="inline-block p-1 focus:ring-2 focus:ring-emerald-400 focus:outline-none rounded" aria-label="Mejora Kit Digital - Agente Digitalizador (se abre en nueva ventana)">
+                        <img src="https://xispascat.com/wp-content/uploads/2023/11/LOGOMKDW11-300x300.png" 
+                             alt="Mejora Kit Digital - Agente Digitalizador Adherido" 
+                             class="h-28 sm:h-32 w-auto mx-auto hover:opacity-90 transition">
+                    </a>
+                </div>
+
+                <!-- TIRA OFICIAL DE LOGOS DE FINANCIACIÓN DEL PROGRAMA KIT DIGITAL -->
+                <div class="pt-2">
+                    <img src="https://xispascat.com/wp-content/uploads/2023/11/Logos_financiacion-21.png" 
+                         alt="Logotipos Oficiales de Financiación: Gobierno de España, Plan de Recuperación, Transformación y Resiliencia, Unión Europea NextGenerationEU y Red.es Kit Digital" 
+                         class="max-w-xl w-full mx-auto h-auto">
+                </div>
+
+                <!-- ENLACES LEGALES INLINE -->
+                <nav aria-label="Navegación legal" class="pt-6 border-t border-slate-900">
+                    <ul class="flex flex-wrap justify-center items-center gap-6 text-xs text-slate-400">
+                        <li>
+                            <a href="#contacto" class="hover:text-emerald-400 underline focus:ring-2 focus:ring-emerald-400 focus:outline-none rounded" aria-label="Consultar Política de Privacidad">Política de privacidad</a>
+                        </li>
+                        <li>
+                            <a href="#contacto" class="hover:text-emerald-400 underline focus:ring-2 focus:ring-emerald-400 focus:outline-none rounded" aria-label="Consultar Aviso Legal">Aviso legal</a>
+                        </li>
+                        <li>
+                            <a href="#contacto" class="hover:text-emerald-400 underline focus:ring-2 focus:ring-emerald-400 focus:outline-none rounded" aria-label="Consultar Política de Cookies">Cookies</a>
+                        </li>
+                    </ul>
+                </nav>
+
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT DE INTERACTIVIDAD Y ACCESIBILIDAD -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. GESTIÓN DEL MENÚ MÓVIL ACCESIBLE
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const openIcon = document.getElementById('menu-open-icon');
+            const closeIcon = document.getElementById('menu-close-icon');
+            const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+            function toggleMenu() {
+                const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+                const newExpanded = !isExpanded;
+
+                mobileMenuBtn.setAttribute('aria-expanded', newExpanded.toString());
+                mobileMenuBtn.setAttribute('aria-label', newExpanded ? 'Cerrar menú de navegación' : 'Abrir menú de navegación');
+                
+                if (newExpanded) {
+                    mobileMenu.classList.remove('hidden');
+                    openIcon.classList.add('hidden');
+                    closeIcon.classList.remove('hidden');
+                } else {
+                    mobileMenu.classList.add('hidden');
+                    openIcon.classList.remove('hidden');
+                    closeIcon.classList.add('hidden');
+                }
+            }
+
+            mobileMenuBtn.addEventListener('click', toggleMenu);
+
+            // Cerrar menú al hacer clic en un enlace
+            mobileNavLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (mobileMenuBtn.getAttribute('aria-expanded') === 'true') {
+                        toggleMenu();
+                    }
+                });
+            });
+
+            // Tecla ESCAPE para cerrar menú
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && mobileMenuBtn.getAttribute('aria-expanded') === 'true') {
+                    toggleMenu();
+                    mobileMenuBtn.focus();
+                }
+            });
+
+            // 2. VALIDACIÓN ACCESIBLE DEL FORMULARIO
+            const contactForm = document.getElementById('contact-form');
+            const formStatus = document.getElementById('form-status');
+
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const nombre = document.getElementById('nombre');
+                const telefono = document.getElementById('telefono');
+                const email = document.getElementById('email');
+                const servicio = document.getElementById('servicio');
+                const privacidad = document.getElementById('privacidad');
+
+                const errors = [];
+
+                if (!nombre.value.trim()) {
+                    errors.push('Por favor, indique su Nombre y Apellidos.');
+                }
+                if (!telefono.value.trim() || !/^[0-9\s\+\-]{9,15}$/.test(telefono.value.trim())) {
+                    errors.push('Por favor, facilite un Teléfono válido de al menos 9 dígitos.');
+                }
+                if (!email.value.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
+                    errors.push('Por favor, introduzca una dirección de Correo Electrónico válida.');
+                }
+                if (!servicio.value) {
+                    errors.push('Por favor, seleccione el Tipo de Servicio requerido.');
+                }
+                if (!privacidad.checked) {
+                    errors.push('Debe aceptar la Política de Privacidad.');
+                }
+
+                formStatus.classList.remove('hidden', 'bg-red-900/50', 'text-red-200', 'border-red-700', 'bg-green-900/50', 'text-green-200', 'border-green-700');
+
+                if (errors.length > 0) {
+                    formStatus.classList.add('bg-red-900/80', 'text-red-100', 'border', 'border-red-700');
+                    formStatus.innerHTML = `
+                        <p class="font-extrabold text-base mb-2">Existen errores en el formulario:</p>
+                        <ul class="list-disc list-inside space-y-1 font-medium">
+                            ${errors.map(err => `<li>${err}</li>`).join('')}
+                        </ul>
+                    `;
+                    formStatus.focus();
+                } else {
+                    formStatus.classList.add('bg-green-900/80', 'text-green-100', 'border', 'border-green-700');
+                    formStatus.innerHTML = `
+                        <p class="font-extrabold text-base">¡Solicitud recibida con éxito!</p>
+                        <p class="font-medium mt-1">Gracias por contactar con Xispas. Un técnico especialista se pondrá en contacto contigo en menos de 24 horas.</p>
+                    `;
+                    contactForm.reset();
+                    formStatus.focus();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
