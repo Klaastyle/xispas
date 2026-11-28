@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog y Noticias de Eficiencia Energética, Aerotermia y Solar | Xispas</title>
-    <meta name="description" content="Guías técnicas, consejos de ahorro y artículos de expertos sobre aerotermia, placas solares, electricidad autorizada y agua caliente sanitaria en Cataluña.">
+    <title>Blog de Eficiencia Energética, Aerotermia y Energía Solar | Xispas</title>
+    <meta name="description" content="Guías técnicas, análisis de ahorro, novedades normativas y consejos de instaladores autorizados sobre aerotermia, placas solares, electricidad y ACS en Cataluña.">
     <meta name="theme-color" content="#052E16">
     <link rel="canonical" href="https://xispascat.com/blog/">
 
     <!-- Open Graph -->
     <meta property="og:locale" content="es_ES">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Blog y Noticias de Eficiencia Energética | Xispas">
-    <meta property="og:description" content="Guías técnicas y consejos de ahorro en aerotermia, placas solares y electricidad en Cataluña.">
+    <meta property="og:title" content="Blog de Eficiencia Energética, Aerotermia y Energía Solar | Xispas">
+    <meta property="og:description" content="Guías técnicas y consejos de ahorro en aerotermia, placas solares y electricidad en Cataluña con instaladores autorizados.">
     <meta property="og:url" content="https://xispascat.com/blog/">
     <meta property="og:site_name" content="Xispas - Energía y Sostenibilidad">
     <meta property="og:image" content="https://xispascat.com/images/logo.png">
@@ -29,6 +29,9 @@
             outline: 3px solid #16A34A !important;
             outline-offset: 2px !important;
         }
+        .post-card.hidden-card {
+            display: none !important;
+        }
     </style>
 </head>
 <body class="bg-slate-50 text-slate-900 font-sans antialiased flex flex-col min-h-screen">
@@ -37,7 +40,7 @@
         Saltar al contenido principal
     </a>
 
-    <!-- HEADER -->
+    <!-- HEADER IDÉNTICO AL SITIO WEB -->
     <header class="bg-slate-950 text-white sticky top-0 z-40 shadow-lg border-b border-emerald-900/40">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-24 md:h-28">
@@ -82,686 +85,1339 @@
     </header>
 
     <main id="main-content" class="grow">
-        <!-- HERO -->
-        <section class="bg-gradient-to-br from-slate-950 via-slate-900 to-emerald-950/60 text-white py-16 md:py-24 border-b border-emerald-900/30">
+        
+        <!-- HERO PRINCIPAL DE CABECERA -->
+        <section class="bg-gradient-to-br from-slate-950 via-slate-900 to-emerald-950/70 text-white py-16 md:py-24 border-b border-emerald-900/40 relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="max-w-3xl">
+                    <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 mb-6">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Centro de Conocimiento Técnico & Energético
+                    </span>
+                    <h1 class="text-4xl sm:text-5xl md:text-6xl font-black text-white leading-tight mb-6 tracking-tight">
+                        Blog de Eficiencia Energética, Aerotermia y Solar
+                    </h1>
+                    <p class="text-lg sm:text-xl text-slate-300 leading-relaxed mb-8">
+                        Aprende a reducir tu factura eléctrica hasta un 75%, optimizar el rendimiento de tus placas solares, tramitar subvenciones en Cataluña y mantener instalaciones 100% seguras.
+                    </p>
+                    
+                    <!-- CIFRAS DESTACADAS -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-slate-800/80">
+                        <div>
+                            <span class="block text-3xl font-black text-emerald-400">30</span>
+                            <span class="text-xs text-slate-400 font-medium">Guías Especializadas</span>
+                        </div>
+                        <div>
+                            <span class="block text-3xl font-black text-white">5</span>
+                            <span class="text-xs text-slate-400 font-medium">Áreas Técnicas</span>
+                        </div>
+                        <div>
+                            <span class="block text-3xl font-black text-emerald-400">75%</span>
+                            <span class="text-xs text-slate-400 font-medium">Ahorro Máximo</span>
+                        </div>
+                        <div>
+                            <span class="block text-3xl font-black text-white">100%</span>
+                            <span class="text-xs text-slate-400 font-medium">Instaladores Autorizados</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Patrón de fondo sutil -->
+            <div class="absolute -right-20 -bottom-20 w-96 h-96 bg-emerald-600/10 rounded-full blur-3xl pointer-events-none" aria-hidden="true"></div>
+        </section>
+
+        <!-- ARTÍCULO DESTACADO (FEATURED POST) -->
+        <section class="py-12 bg-white border-b border-slate-200">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <span class="inline-block px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 mb-4">
-                    Blog de Innovación Energética & Sostenibilidad
-                </span>
-                <h1 class="text-4xl sm:text-5xl md:text-6xl font-black text-white mb-6 tracking-tight">
-                    Artículos, Guías y Consejos Técnicos
-                </h1>
-                <p class="text-xl text-slate-300 max-w-3xl leading-relaxed">
-                    Aprende cómo optimizar el consumo de tu hogar, alargar la vida de tus placas solares, elegir aerotermia y mantener instalaciones eléctricas 100% seguras.
-                </p>
+                <div class="bg-gradient-to-r from-slate-900 to-slate-950 text-white rounded-3xl p-8 sm:p-12 shadow-xl border border-slate-800 flex flex-col lg:flex-row items-center justify-between gap-8">
+                    <div class="max-w-2xl">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="px-3 py-1 bg-amber-400 text-slate-950 font-black text-xs rounded-full uppercase tracking-wider">⭐ Artículo Destacado</span>
+                            <span class="text-emerald-400 text-xs font-bold">Aerotermia y Climatización</span>
+                            <span class="text-slate-400 text-xs">⏱️ 9 min de lectura</span>
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl md:text-4xl font-black text-white mb-4 leading-snug">
+                            <a href="que-es-la-aerotermia-y-como-ayuda-a-ahorrar-energia-en-casa/index.html" class="hover:text-emerald-400 transition">
+                                Qué es la aerotermia y cómo ayuda a ahorrar energía
+                            </a>
+                        </h2>
+                        <p class="text-slate-300 text-base leading-relaxed mb-6">
+                            Descubre qué es la aerotermia, cómo funciona y de qué manera puede ayudarte a ahorrar energía en casa con un sistema eficiente y sostenible.
+                        </p>
+                        <div class="flex items-center gap-4 flex-wrap">
+                            <a href="que-es-la-aerotermia-y-como-ayuda-a-ahorrar-energia-en-casa/index.html" class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold px-6 py-3.5 rounded-xl shadow-lg transition">
+                                <span>Leer Guía Completa</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </a>
+                            <span class="text-xs text-slate-400">📅 Publicado en Septiembre 2025 por el Equipo Técnico</span>
+                        </div>
+                    </div>
+                    <div class="hidden lg:flex w-72 h-72 rounded-2xl bg-emerald-950/40 border border-emerald-500/20 p-6 flex-col justify-between text-center items-center">
+                        <div class="w-16 h-16 rounded-2xl bg-emerald-600 text-white flex items-center justify-center text-3xl font-black">
+                            ⚡
+                        </div>
+                        <div>
+                            <span class="text-emerald-400 font-bold text-sm block mb-1">Ahorro Energético Comprobado</span>
+                            <p class="text-slate-300 text-xs leading-relaxed">Instalaciones de aerotermia certificadas en Cataluña con amortización en 4 a 6 años.</p>
+                        </div>
+                        <span class="text-xs font-semibold text-slate-400">Xispas · Sant Celoni</span>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <!-- FILTROS Y CONTADOR -->
-        <section class="bg-white border-b border-slate-200 py-6 sticky top-24 md:top-28 z-30 shadow-sm">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between flex-wrap gap-4">
-                <div class="flex items-center gap-2 flex-wrap text-xs font-bold">
-                    <span class="text-slate-500 uppercase tracking-wider mr-2">Temáticas:</span>
-                    <span class="px-3 py-1.5 bg-slate-900 text-white rounded-lg cursor-pointer">Todos (24)</span>
-                    <span class="px-3 py-1.5 bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-lg cursor-pointer">Aerotermia</span>
-                    <span class="px-3 py-1.5 bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-lg cursor-pointer">Energía Solar</span>
-                    <span class="px-3 py-1.5 bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-lg cursor-pointer">Electricidad</span>
-                    <span class="px-3 py-1.5 bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-lg cursor-pointer">ACS</span>
-                    <span class="px-3 py-1.5 bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-lg cursor-pointer">Eficiencia</span>
-                </div>
-                <div class="text-xs text-slate-500 font-semibold">
-                    Mostrando 24 artículos especializados
-                </div>
+        <!-- SECCIÓN DE BUSCADOR Y FILTROS INTERACTIVOS (CONTROLES SEMÁNTICOS CON <search>) -->
+        <section class="bg-white border-b border-slate-200 py-8 sticky top-24 md:top-28 z-30 shadow-md">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <search>
+                    <form id="search-filter-form" role="search" onsubmit="event.preventDefault();" class="space-y-6">
+                        
+                        <!-- BARRA DE BÚSQUEDA ACCESIBLE -->
+                        <div class="relative flex items-center">
+                            <label for="blog-search-input" class="sr-only">Buscar artículos en el blog</label>
+                            <div class="absolute left-4.5 text-slate-400 pointer-events-none flex items-center">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                            </div>
+                            
+                            <input type="search" 
+                                   id="blog-search-input" 
+                                   name="q"
+                                   class="w-full pl-14 pr-24 py-4 rounded-2xl bg-slate-100/80 border-2 border-slate-200 text-slate-900 placeholder:text-slate-500 font-medium text-base sm:text-lg focus:bg-white focus:border-emerald-600 focus:ring-4 focus:ring-emerald-500/20 transition focus:outline-none min-h-[52px]"
+                                   placeholder="Buscar por tema, palabra clave (ej. aerotermia, placas solares, batería, averías, IRPF, ACS)..."
+                                   autocomplete="off"
+                                   autocapitalize="none"
+                                   autocorrect="off"
+                                   spellcheck="false">
+                            
+                            <!-- BOTÓN LIMPIAR BÚSQUEDA -->
+                            <button type="button" 
+                                    id="btn-clear-search" 
+                                    class="hidden absolute right-4 px-3 py-1.5 text-xs font-bold text-slate-500 hover:text-slate-800 bg-slate-200/80 hover:bg-slate-300 rounded-lg transition"
+                                    aria-label="Borrar texto de búsqueda">
+                                ✕ Limpiar
+                            </button>
+                        </div>
+
+                        <!-- CHIPS DE FILTRO POR CATEGORÍA Y SELECTOR DE ORDEN -->
+                        <div class="flex items-center justify-between flex-wrap gap-4 pt-1">
+                            
+                            <!-- Pestañas de categoría accesibles con aria-pressed -->
+                            <fieldset class="flex items-center gap-2 flex-wrap m-0 p-0 border-0">
+                                <legend class="sr-only">Filtrar artículos por categoría temática</legend>
+                                
+                                <button type="button" 
+                                        data-category="todos" 
+                                        class="filter-btn active min-h-[44px] px-4 py-2 rounded-xl text-xs font-bold transition bg-emerald-600 text-white shadow-sm border border-emerald-600 focus:ring-2 focus:ring-emerald-400"
+                                        aria-pressed="true">
+                                    Todos (30)
+                                </button>
+                                
+                                <button type="button" 
+                                        data-category="aerotermia" 
+                                        class="filter-btn min-h-[44px] px-4 py-2 rounded-xl text-xs font-bold transition bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 focus:ring-2 focus:ring-emerald-400"
+                                        aria-pressed="false">
+                                    Aerotermia & Climatización
+                                </button>
+                                
+                                <button type="button" 
+                                        data-category="solar" 
+                                        class="filter-btn min-h-[44px] px-4 py-2 rounded-xl text-xs font-bold transition bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 focus:ring-2 focus:ring-emerald-400"
+                                        aria-pressed="false">
+                                    Energía Solar
+                                </button>
+                                
+                                <button type="button" 
+                                        data-category="electricidad" 
+                                        class="filter-btn min-h-[44px] px-4 py-2 rounded-xl text-xs font-bold transition bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 focus:ring-2 focus:ring-emerald-400"
+                                        aria-pressed="false">
+                                    Electricidad & Seguridad
+                                </button>
+                                
+                                <button type="button" 
+                                        data-category="acs" 
+                                        class="filter-btn min-h-[44px] px-4 py-2 rounded-xl text-xs font-bold transition bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 focus:ring-2 focus:ring-emerald-400"
+                                        aria-pressed="false">
+                                    Agua Caliente (ACS)
+                                </button>
+                                
+                                <button type="button" 
+                                        data-category="eficiencia" 
+                                        class="filter-btn min-h-[44px] px-4 py-2 rounded-xl text-xs font-bold transition bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 focus:ring-2 focus:ring-emerald-400"
+                                        aria-pressed="false">
+                                    Eficiencia Energética
+                                </button>
+                            </fieldset>
+
+                            <!-- CONTADOR EN VIVO (ARIA-LIVE) Y ORDENACIÓN -->
+                            <div class="flex items-center gap-4 text-xs">
+                                <div id="results-count" 
+                                     class="font-bold text-slate-600 bg-slate-100 px-3.5 py-2 rounded-xl border border-slate-200"
+                                     aria-live="polite">
+                                    Mostrando 30 artículos
+                                </div>
+                                
+                                <div class="flex items-center gap-1.5">
+                                    <label for="sort-select" class="font-semibold text-slate-500">Ordenar:</label>
+                                    <select id="sort-select" 
+                                            class="bg-slate-100 border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold text-slate-700 focus:ring-2 focus:ring-emerald-400 focus:outline-none cursor-pointer">
+                                        <option value="recent">Más recientes</option>
+                                        <option value="oldest">Más antiguos</option>
+                                        <option value="readtime-asc">Menor lectura</option>
+                                        <option value="readtime-desc">Mayor lectura</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </form>
+                </search>
+
             </div>
         </section>
 
-        <!-- GRID DE ARTÍCULOS -->
+        <!-- SECCIÓN DE GRID DE ARTÍCULOS -->
         <section class="py-16 md:py-24 bg-slate-50 text-slate-900">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- GRID DINÁMICO DE TARJETAS -->
+                <div id="posts-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                     
-        <!-- POST CARD: que-es-la-aerotermia-y-como-ayuda-a-ahorrar-energia-en-casa -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="aerotermia"
+                 data-category-name="aerotermia y climatización"
+                 data-title="qué es la aerotermia y cómo ayuda a ahorrar energía"
+                 data-summary="descubre qué es la aerotermia, cómo funciona y de qué manera puede ayudarte a ahorrar energía en casa con un sistema eficiente y sostenible."
+                 data-keyphrase="qué es la aerotermia"
+                 data-readtime="9"
+                 data-date="Septiembre 2025">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">
                         Aerotermia y Climatización
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Septiembre 2025</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="que-es-la-aerotermia-y-como-ayuda-a-ahorrar-energia-en-casa/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="que-es-la-aerotermia-y-como-ayuda-a-ahorrar-energia-en-casa/index.html" class="focus:outline-none">
                         Qué es la aerotermia y cómo ayuda a ahorrar energía
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Descubre qué es la aerotermia, cómo funciona y de qué manera puede ayudarte a ahorrar energía en casa con un sistema eficiente y sostenible.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 9 min de lectura</span>
-                <a href="que-es-la-aerotermia-y-como-ayuda-a-ahorrar-energia-en-casa/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Qué es la aerotermia y cómo ayuda a ahorrar energía">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 9 min de lectura
+                </span>
+                <a href="que-es-la-aerotermia-y-como-ayuda-a-ahorrar-energia-en-casa/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Qué es la aerotermia y cómo ayuda a ahorrar energía">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: ventajas-de-revisar-tu-instalacion-electrica-antes-del-otono -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="electricidad"
+                 data-category-name="electricidad y seguridad"
+                 data-title="ventajas de revisar tu instalación eléctrica antes del otoño"
+                 data-summary="conoce por qué revisar tu instalación eléctrica antes del otoño ayuda a mejorar la seguridad, evitar averías y preparar tu vivienda para un mayor consumo energético."
+                 data-keyphrase="revisar instalación eléctrica antes del otoño"
+                 data-readtime="8"
+                 data-date="Septiembre 2025">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-blue-100 text-blue-800">
                         Electricidad y Seguridad
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Septiembre 2025</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="ventajas-de-revisar-tu-instalacion-electrica-antes-del-otono/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="ventajas-de-revisar-tu-instalacion-electrica-antes-del-otono/index.html" class="focus:outline-none">
                         Ventajas de revisar tu instalación eléctrica antes del otoño
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Conoce por qué revisar tu instalación eléctrica antes del otoño ayuda a mejorar la seguridad, evitar averías y preparar tu vivienda para un mayor consumo energético.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 8 min de lectura</span>
-                <a href="ventajas-de-revisar-tu-instalacion-electrica-antes-del-otono/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Ventajas de revisar tu instalación eléctrica antes del otoño">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 8 min de lectura
+                </span>
+                <a href="ventajas-de-revisar-tu-instalacion-electrica-antes-del-otono/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Ventajas de revisar tu instalación eléctrica antes del otoño">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: mantenimiento-fotovoltaico-claves-para-alargar-la-vida-de-tus-placas-solares -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="solar"
+                 data-category-name="energía solar"
+                 data-title="mantenimiento fotovoltaico: claves para alargar la vida de tus placas solares"
+                 data-summary="descubre cómo realizar un correcto mantenimiento fotovoltaico para mejorar el rendimiento, prolongar la vida útil de tus placas solares y evitar averías."
+                 data-keyphrase="mantenimiento fotovoltaico"
+                 data-readtime="9"
+                 data-date="Octubre 2025">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-sky-100 text-sky-800">
                         Energía Solar
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Octubre 2025</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="mantenimiento-fotovoltaico-claves-para-alargar-la-vida-de-tus-placas-solares/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="mantenimiento-fotovoltaico-claves-para-alargar-la-vida-de-tus-placas-solares/index.html" class="focus:outline-none">
                         Mantenimiento fotovoltaico: claves para alargar la vida de tus placas solares
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Descubre cómo realizar un correcto mantenimiento fotovoltaico para mejorar el rendimiento, prolongar la vida útil de tus placas solares y evitar averías.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 9 min de lectura</span>
-                <a href="mantenimiento-fotovoltaico-claves-para-alargar-la-vida-de-tus-placas-solares/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Mantenimiento fotovoltaico: claves para alargar la vida de tus placas solares">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 9 min de lectura
+                </span>
+                <a href="mantenimiento-fotovoltaico-claves-para-alargar-la-vida-de-tus-placas-solares/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Mantenimiento fotovoltaico: claves para alargar la vida de tus placas solares">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: como-detectar-fallos-habituales-en-una-instalacion-de-placas-solares -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="solar"
+                 data-category-name="energía solar"
+                 data-title="cómo detectar fallos habituales en una instalación de placas solares"
+                 data-summary="aprende a identificar los fallos más comunes en una instalación fotovoltaica y cuándo es recomendable realizar una revisión profesional."
+                 data-keyphrase="fallos en placas solares"
+                 data-readtime="8"
+                 data-date="Octubre 2025">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-sky-100 text-sky-800">
                         Energía Solar
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Octubre 2025</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="como-detectar-fallos-habituales-en-una-instalacion-de-placas-solares/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="como-detectar-fallos-habituales-en-una-instalacion-de-placas-solares/index.html" class="focus:outline-none">
                         Cómo detectar fallos habituales en una instalación de placas solares
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Aprende a identificar los fallos más comunes en una instalación fotovoltaica y cuándo es recomendable realizar una revisión profesional.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 8 min de lectura</span>
-                <a href="como-detectar-fallos-habituales-en-una-instalacion-de-placas-solares/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Cómo detectar fallos habituales en una instalación de placas solares">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 8 min de lectura
+                </span>
+                <a href="como-detectar-fallos-habituales-en-una-instalacion-de-placas-solares/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Cómo detectar fallos habituales en una instalación de placas solares">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: agua-caliente-sanitaria-que-sistema-acs-elegir-para-tu-vivienda-o-negocio -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="acs"
+                 data-category-name="agua caliente sanitaria (acs)"
+                 data-title="agua caliente sanitaria: qué sistema acs elegir"
+                 data-summary="descubre qué sistema acs elegir para tu vivienda o negocio y conoce las opciones más eficientes para disponer de agua caliente sanitaria con menor consumo energético."
+                 data-keyphrase="sistema acs"
+                 data-readtime="9"
+                 data-date="Noviembre 2025">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">
                         Agua Caliente Sanitaria (ACS)
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Noviembre 2025</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="agua-caliente-sanitaria-que-sistema-acs-elegir-para-tu-vivienda-o-negocio/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="agua-caliente-sanitaria-que-sistema-acs-elegir-para-tu-vivienda-o-negocio/index.html" class="focus:outline-none">
                         Agua caliente sanitaria: qué sistema ACS elegir
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Descubre qué sistema ACS elegir para tu vivienda o negocio y conoce las opciones más eficientes para disponer de agua caliente sanitaria con menor consumo energético.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 9 min de lectura</span>
-                <a href="agua-caliente-sanitaria-que-sistema-acs-elegir-para-tu-vivienda-o-negocio/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Agua caliente sanitaria: qué sistema ACS elegir">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 9 min de lectura
+                </span>
+                <a href="agua-caliente-sanitaria-que-sistema-acs-elegir-para-tu-vivienda-o-negocio/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Agua caliente sanitaria: qué sistema ACS elegir">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: aerotermia-en-invierno-como-mantener-el-confort-reduciendo-el-consumo -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="aerotermia"
+                 data-category-name="aerotermia y climatización"
+                 data-title="aerotermia en invierno: confort y ahorro energético"
+                 data-summary="conoce cómo funciona la aerotermia en invierno y cómo mantener el confort en casa reduciendo el consumo energético durante los meses fríos."
+                 data-keyphrase="aerotermia en invierno"
+                 data-readtime="8"
+                 data-date="Noviembre 2025">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">
                         Aerotermia y Climatización
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Noviembre 2025</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="aerotermia-en-invierno-como-mantener-el-confort-reduciendo-el-consumo/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="aerotermia-en-invierno-como-mantener-el-confort-reduciendo-el-consumo/index.html" class="focus:outline-none">
                         Aerotermia en invierno: confort y ahorro energético
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Conoce cómo funciona la aerotermia en invierno y cómo mantener el confort en casa reduciendo el consumo energético durante los meses fríos.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 8 min de lectura</span>
-                <a href="aerotermia-en-invierno-como-mantener-el-confort-reduciendo-el-consumo/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Aerotermia en invierno: confort y ahorro energético">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 8 min de lectura
+                </span>
+                <a href="aerotermia-en-invierno-como-mantener-el-confort-reduciendo-el-consumo/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Aerotermia en invierno: confort y ahorro energético">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: consejos-para-mejorar-la-eficiencia-energetica-de-tu-hogar-durante-el-invierno -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="eficiencia"
+                 data-category-name="eficiencia energética"
+                 data-title="consejos para mejorar la eficiencia energética en invierno"
+                 data-summary="descubre consejos prácticos para mejorar la eficiencia energética de tu hogar durante el invierno, reducir el consumo y mantener el confort en casa."
+                 data-keyphrase="eficiencia energética en invierno"
+                 data-readtime="8"
+                 data-date="Diciembre 2025">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">
                         Eficiencia Energética
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Diciembre 2025</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="consejos-para-mejorar-la-eficiencia-energetica-de-tu-hogar-durante-el-invierno/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="consejos-para-mejorar-la-eficiencia-energetica-de-tu-hogar-durante-el-invierno/index.html" class="focus:outline-none">
                         Consejos para mejorar la eficiencia energética en invierno
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Descubre consejos prácticos para mejorar la eficiencia energética de tu hogar durante el invierno, reducir el consumo y mantener el confort en casa.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 8 min de lectura</span>
-                <a href="consejos-para-mejorar-la-eficiencia-energetica-de-tu-hogar-durante-el-invierno/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Consejos para mejorar la eficiencia energética en invierno">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 8 min de lectura
+                </span>
+                <a href="consejos-para-mejorar-la-eficiencia-energetica-de-tu-hogar-durante-el-invierno/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Consejos para mejorar la eficiencia energética en invierno">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: por-que-es-importante-contar-con-tecnicos-certificados-para-trabajos-electricos -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="electricidad"
+                 data-category-name="electricidad y seguridad"
+                 data-title="técnicos certificados para trabajos eléctricos"
+                 data-summary="conoce por qué es importante contratar técnicos certificados para trabajos eléctricos y cómo garantizar instalaciones seguras, legales y eficientes."
+                 data-keyphrase="técnicos certificados para trabajos eléctricos"
+                 data-readtime="8"
+                 data-date="Diciembre 2025">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-blue-100 text-blue-800">
                         Electricidad y Seguridad
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Diciembre 2025</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="por-que-es-importante-contar-con-tecnicos-certificados-para-trabajos-electricos/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="por-que-es-importante-contar-con-tecnicos-certificados-para-trabajos-electricos/index.html" class="focus:outline-none">
                         Técnicos certificados para trabajos eléctricos
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Conoce por qué es importante contratar técnicos certificados para trabajos eléctricos y cómo garantizar instalaciones seguras, legales y eficientes.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 8 min de lectura</span>
-                <a href="por-que-es-importante-contar-con-tecnicos-certificados-para-trabajos-electricos/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Técnicos certificados para trabajos eléctricos">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 8 min de lectura
+                </span>
+                <a href="por-que-es-importante-contar-con-tecnicos-certificados-para-trabajos-electricos/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Técnicos certificados para trabajos eléctricos">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: reparacion-de-placas-solares-senales-de-que-tu-instalacion-necesita-revision -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="solar"
+                 data-category-name="energía solar"
+                 data-title="reparación de placas solares: señales de revisión"
+                 data-summary="descubre las señales que indican que tu instalación necesita una reparación de placas solares y cuándo conviene solicitar una revisión profesional."
+                 data-keyphrase="reparación de placas solares"
+                 data-readtime="9"
+                 data-date="Enero 2026">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-sky-100 text-sky-800">
                         Energía Solar
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Enero 2026</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="reparacion-de-placas-solares-senales-de-que-tu-instalacion-necesita-revision/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="reparacion-de-placas-solares-senales-de-que-tu-instalacion-necesita-revision/index.html" class="focus:outline-none">
                         Reparación de placas solares: señales de revisión
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Descubre las señales que indican que tu instalación necesita una reparación de placas solares y cuándo conviene solicitar una revisión profesional.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 9 min de lectura</span>
-                <a href="reparacion-de-placas-solares-senales-de-que-tu-instalacion-necesita-revision/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Reparación de placas solares: señales de revisión">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 9 min de lectura
+                </span>
+                <a href="reparacion-de-placas-solares-senales-de-que-tu-instalacion-necesita-revision/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Reparación de placas solares: señales de revisión">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: como-reducir-la-factura-electrica-con-soluciones-energeticas-eficientes -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="eficiencia"
+                 data-category-name="eficiencia energética"
+                 data-title="cómo reducir la factura eléctrica con soluciones eficientes"
+                 data-summary="conoce cómo reducir la factura eléctrica mediante soluciones energéticas eficientes, instalaciones optimizadas y sistemas que ayudan a consumir menos energía."
+                 data-keyphrase="reducir la factura eléctrica"
+                 data-readtime="9"
+                 data-date="Enero 2026">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">
                         Eficiencia Energética
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Enero 2026</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="como-reducir-la-factura-electrica-con-soluciones-energeticas-eficientes/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="como-reducir-la-factura-electrica-con-soluciones-energeticas-eficientes/index.html" class="focus:outline-none">
                         Cómo reducir la factura eléctrica con soluciones eficientes
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Conoce cómo reducir la factura eléctrica mediante soluciones energéticas eficientes, instalaciones optimizadas y sistemas que ayudan a consumir menos energía.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 9 min de lectura</span>
-                <a href="como-reducir-la-factura-electrica-con-soluciones-energeticas-eficientes/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Cómo reducir la factura eléctrica con soluciones eficientes">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 9 min de lectura
+                </span>
+                <a href="como-reducir-la-factura-electrica-con-soluciones-energeticas-eficientes/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Cómo reducir la factura eléctrica con soluciones eficientes">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: acs-y-aerotermia-una-combinacion-eficiente-para-agua-caliente-en-el-hogar -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="aerotermia"
+                 data-category-name="aerotermia y climatización"
+                 data-title="acs y aerotermia: agua caliente eficiente en el hogar"
+                 data-summary="descubre cómo combinar acs y aerotermia para disponer de agua caliente en el hogar de forma eficiente, sostenible y con menor consumo energético."
+                 data-keyphrase="acs y aerotermia"
+                 data-readtime="8"
+                 data-date="Febrero 2026">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">
                         Aerotermia y Climatización
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Febrero 2026</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="acs-y-aerotermia-una-combinacion-eficiente-para-agua-caliente-en-el-hogar/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="acs-y-aerotermia-una-combinacion-eficiente-para-agua-caliente-en-el-hogar/index.html" class="focus:outline-none">
                         ACS y aerotermia: agua caliente eficiente en el hogar
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Descubre cómo combinar ACS y aerotermia para disponer de agua caliente en el hogar de forma eficiente, sostenible y con menor consumo energético.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 8 min de lectura</span>
-                <a href="acs-y-aerotermia-una-combinacion-eficiente-para-agua-caliente-en-el-hogar/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre ACS y aerotermia: agua caliente eficiente en el hogar">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 8 min de lectura
+                </span>
+                <a href="acs-y-aerotermia-una-combinacion-eficiente-para-agua-caliente-en-el-hogar/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre ACS y aerotermia: agua caliente eficiente en el hogar">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: problemas-electricos-frecuentes-en-viviendas-y-como-solucionarlos-con-seguridad -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="electricidad"
+                 data-category-name="electricidad y seguridad"
+                 data-title="problemas eléctricos frecuentes en viviendas"
+                 data-summary="conoce los problemas eléctricos más frecuentes en viviendas, cómo detectarlos y cuándo es necesario contar con técnicos profesionales para solucionarlos con seguridad."
+                 data-keyphrase="problemas eléctricos frecuentes en viviendas"
+                 data-readtime="8"
+                 data-date="Febrero 2026">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-blue-100 text-blue-800">
                         Electricidad y Seguridad
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Febrero 2026</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="problemas-electricos-frecuentes-en-viviendas-y-como-solucionarlos-con-seguridad/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="problemas-electricos-frecuentes-en-viviendas-y-como-solucionarlos-con-seguridad/index.html" class="focus:outline-none">
                         Problemas eléctricos frecuentes en viviendas
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Conoce los problemas eléctricos más frecuentes en viviendas, cómo detectarlos y cuándo es necesario contar con técnicos profesionales para solucionarlos con seguridad.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 8 min de lectura</span>
-                <a href="problemas-electricos-frecuentes-en-viviendas-y-como-solucionarlos-con-seguridad/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Problemas eléctricos frecuentes en viviendas">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 8 min de lectura
+                </span>
+                <a href="problemas-electricos-frecuentes-en-viviendas-y-como-solucionarlos-con-seguridad/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Problemas eléctricos frecuentes en viviendas">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: como-preparar-tus-placas-solares-para-los-meses-de-mayor-produccion -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="solar"
+                 data-category-name="energía solar"
+                 data-title="cómo preparar tus placas solares para mayor producción"
+                 data-summary="descubre cómo preparar tus placas solares para los meses de mayor producción y mejorar el rendimiento de tu instalación fotovoltaica."
+                 data-keyphrase="preparar placas solares para mayor producción"
+                 data-readtime="9"
+                 data-date="Marzo 2026">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-sky-100 text-sky-800">
                         Energía Solar
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Marzo 2026</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="como-preparar-tus-placas-solares-para-los-meses-de-mayor-produccion/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="como-preparar-tus-placas-solares-para-los-meses-de-mayor-produccion/index.html" class="focus:outline-none">
                         Cómo preparar tus placas solares para mayor producción
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Descubre cómo preparar tus placas solares para los meses de mayor producción y mejorar el rendimiento de tu instalación fotovoltaica.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 9 min de lectura</span>
-                <a href="como-preparar-tus-placas-solares-para-los-meses-de-mayor-produccion/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Cómo preparar tus placas solares para mayor producción">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 9 min de lectura
+                </span>
+                <a href="como-preparar-tus-placas-solares-para-los-meses-de-mayor-produccion/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Cómo preparar tus placas solares para mayor producción">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: eficiencia-energetica-para-negocios-soluciones-electricas-y-renovables -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="eficiencia"
+                 data-category-name="eficiencia energética"
+                 data-title="eficiencia energética para negocios: soluciones renovables"
+                 data-summary="conoce soluciones de eficiencia energética para negocios, desde instalaciones eléctricas optimizadas hasta sistemas renovables para reducir costes."
+                 data-keyphrase="eficiencia energética para negocios"
+                 data-readtime="9"
+                 data-date="Marzo 2026">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">
                         Eficiencia Energética
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Marzo 2026</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="eficiencia-energetica-para-negocios-soluciones-electricas-y-renovables/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="eficiencia-energetica-para-negocios-soluciones-electricas-y-renovables/index.html" class="focus:outline-none">
                         Eficiencia energética para negocios: soluciones renovables
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Conoce soluciones de eficiencia energética para negocios, desde instalaciones eléctricas optimizadas hasta sistemas renovables para reducir costes.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 9 min de lectura</span>
-                <a href="eficiencia-energetica-para-negocios-soluciones-electricas-y-renovables/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Eficiencia energética para negocios: soluciones renovables">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 9 min de lectura
+                </span>
+                <a href="eficiencia-energetica-para-negocios-soluciones-electricas-y-renovables/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Eficiencia energética para negocios: soluciones renovables">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: mantenimiento-de-placas-solares-en-verano-consejos-para-mejorar-el-rendimiento -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="solar"
+                 data-category-name="energía solar"
+                 data-title="mantenimiento de placas solares en verano"
+                 data-summary="descubre cómo realizar el mantenimiento de placas solares en verano para mejorar el rendimiento, evitar pérdidas de producción y alargar la vida útil de tu instalación."
+                 data-keyphrase="mantenimiento de placas solares en verano"
+                 data-readtime="8"
+                 data-date="Abril 2026">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-sky-100 text-sky-800">
                         Energía Solar
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Abril 2026</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="mantenimiento-de-placas-solares-en-verano-consejos-para-mejorar-el-rendimiento/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="mantenimiento-de-placas-solares-en-verano-consejos-para-mejorar-el-rendimiento/index.html" class="focus:outline-none">
                         Mantenimiento de placas solares en verano
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Descubre cómo realizar el mantenimiento de placas solares en verano para mejorar el rendimiento, evitar pérdidas de producción y alargar la vida útil de tu instalación.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 8 min de lectura</span>
-                <a href="mantenimiento-de-placas-solares-en-verano-consejos-para-mejorar-el-rendimiento/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Mantenimiento de placas solares en verano">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 8 min de lectura
+                </span>
+                <a href="mantenimiento-de-placas-solares-en-verano-consejos-para-mejorar-el-rendimiento/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Mantenimiento de placas solares en verano">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: instalaciones-electricas-seguras-por-que-no-conviene-dejar-averias-sin-revisar -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="electricidad"
+                 data-category-name="electricidad y seguridad"
+                 data-title="instalaciones eléctricas seguras: revisa tus averías"
+                 data-summary="conoce por qué es importante mantener instalaciones eléctricas seguras y no dejar averías sin revisar para evitar riesgos, fallos y problemas mayores."
+                 data-keyphrase="instalaciones eléctricas seguras"
+                 data-readtime="8"
+                 data-date="Abril 2026">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-blue-100 text-blue-800">
                         Electricidad y Seguridad
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Abril 2026</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="instalaciones-electricas-seguras-por-que-no-conviene-dejar-averias-sin-revisar/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="instalaciones-electricas-seguras-por-que-no-conviene-dejar-averias-sin-revisar/index.html" class="focus:outline-none">
                         Instalaciones eléctricas seguras: revisa tus averías
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Conoce por qué es importante mantener instalaciones eléctricas seguras y no dejar averías sin revisar para evitar riesgos, fallos y problemas mayores.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 8 min de lectura</span>
-                <a href="instalaciones-electricas-seguras-por-que-no-conviene-dejar-averias-sin-revisar/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Instalaciones eléctricas seguras: revisa tus averías">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 8 min de lectura
+                </span>
+                <a href="instalaciones-electricas-seguras-por-que-no-conviene-dejar-averias-sin-revisar/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Instalaciones eléctricas seguras: revisa tus averías">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: que-revisar-en-una-instalacion-fotovoltaica-antes-del-verano -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="solar"
+                 data-category-name="energía solar"
+                 data-title="qué revisar en una instalación fotovoltaica antes del verano"
+                 data-summary="descubre qué revisar en una instalación fotovoltaica antes del verano para mejorar el rendimiento, evitar averías y aprovechar los meses de mayor producción solar."
+                 data-keyphrase="revisar instalación fotovoltaica antes del verano"
+                 data-readtime="9"
+                 data-date="Mayo 2026">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-sky-100 text-sky-800">
                         Energía Solar
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Mayo 2026</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="que-revisar-en-una-instalacion-fotovoltaica-antes-del-verano/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="que-revisar-en-una-instalacion-fotovoltaica-antes-del-verano/index.html" class="focus:outline-none">
                         Qué revisar en una instalación fotovoltaica antes del verano
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Descubre qué revisar en una instalación fotovoltaica antes del verano para mejorar el rendimiento, evitar averías y aprovechar los meses de mayor producción solar.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 9 min de lectura</span>
-                <a href="que-revisar-en-una-instalacion-fotovoltaica-antes-del-verano/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Qué revisar en una instalación fotovoltaica antes del verano">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 9 min de lectura
+                </span>
+                <a href="que-revisar-en-una-instalacion-fotovoltaica-antes-del-verano/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Qué revisar en una instalación fotovoltaica antes del verano">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: aerotermia-para-viviendas-ahorro-confort-y-sostenibilidad -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="aerotermia"
+                 data-category-name="aerotermia y climatización"
+                 data-title="aerotermia para viviendas: ahorro y confort"
+                 data-summary="conoce las ventajas de la aerotermia para viviendas y cómo este sistema permite ahorrar energía, mejorar el confort y apostar por una climatización sostenible."
+                 data-keyphrase="aerotermia para viviendas"
+                 data-readtime="9"
+                 data-date="Mayo 2026">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">
                         Aerotermia y Climatización
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Mayo 2026</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="aerotermia-para-viviendas-ahorro-confort-y-sostenibilidad/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="aerotermia-para-viviendas-ahorro-confort-y-sostenibilidad/index.html" class="focus:outline-none">
                         Aerotermia para viviendas: ahorro y confort
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Conoce las ventajas de la aerotermia para viviendas y cómo este sistema permite ahorrar energía, mejorar el confort y apostar por una climatización sostenible.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 9 min de lectura</span>
-                <a href="aerotermia-para-viviendas-ahorro-confort-y-sostenibilidad/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Aerotermia para viviendas: ahorro y confort">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 9 min de lectura
+                </span>
+                <a href="aerotermia-para-viviendas-ahorro-confort-y-sostenibilidad/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Aerotermia para viviendas: ahorro y confort">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: reparacion-de-placas-solares-tras-altas-temperaturas-o-perdida-de-rendimiento -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="solar"
+                 data-category-name="energía solar"
+                 data-title="reparación de placas solares tras altas temperaturas"
+                 data-summary="descubre cuándo es necesaria la reparación de placas solares tras altas temperaturas, pérdida de rendimiento o fallos en tu instalación fotovoltaica."
+                 data-keyphrase="reparación de placas solares"
+                 data-readtime="9"
+                 data-date="Junio 2026">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-sky-100 text-sky-800">
                         Energía Solar
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Junio 2026</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="reparacion-de-placas-solares-tras-altas-temperaturas-o-perdida-de-rendimiento/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="reparacion-de-placas-solares-tras-altas-temperaturas-o-perdida-de-rendimiento/index.html" class="focus:outline-none">
                         Reparación de placas solares tras altas temperaturas
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Descubre cuándo es necesaria la reparación de placas solares tras altas temperaturas, pérdida de rendimiento o fallos en tu instalación fotovoltaica.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 9 min de lectura</span>
-                <a href="reparacion-de-placas-solares-tras-altas-temperaturas-o-perdida-de-rendimiento/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Reparación de placas solares tras altas temperaturas">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 9 min de lectura
+                </span>
+                <a href="reparacion-de-placas-solares-tras-altas-temperaturas-o-perdida-de-rendimiento/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Reparación de placas solares tras altas temperaturas">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: sistemas-acs-eficientes-como-asegurar-agua-caliente-con-menor-consumo-energetico -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="acs"
+                 data-category-name="agua caliente sanitaria (acs)"
+                 data-title="sistemas acs eficientes para menor consumo energético"
+                 data-summary="conoce cómo los sistemas acs eficientes permiten asegurar agua caliente sanitaria con menor consumo energético en viviendas, negocios y comunidades."
+                 data-keyphrase="sistemas acs eficientes"
+                 data-readtime="9"
+                 data-date="Junio 2026">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">
                         Agua Caliente Sanitaria (ACS)
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Junio 2026</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="sistemas-acs-eficientes-como-asegurar-agua-caliente-con-menor-consumo-energetico/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="sistemas-acs-eficientes-como-asegurar-agua-caliente-con-menor-consumo-energetico/index.html" class="focus:outline-none">
                         Sistemas ACS eficientes para menor consumo energético
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Conoce cómo los sistemas ACS eficientes permiten asegurar agua caliente sanitaria con menor consumo energético en viviendas, negocios y comunidades.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 9 min de lectura</span>
-                <a href="sistemas-acs-eficientes-como-asegurar-agua-caliente-con-menor-consumo-energetico/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Sistemas ACS eficientes para menor consumo energético">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 9 min de lectura
+                </span>
+                <a href="sistemas-acs-eficientes-como-asegurar-agua-caliente-con-menor-consumo-energetico/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Sistemas ACS eficientes para menor consumo energético">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: aerotermia-con-suelo-refrescante-como-funciona-y-claves-para-el-verano -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="aerotermia"
+                 data-category-name="aerotermia y climatización"
+                 data-title="aerotermia con suelo refrescante: confort en verano"
+                 data-summary="descubre cómo funciona la aerotermia con suelo refrescante, cómo evitar condensaciones y por qué es la alternativa más eficiente al aire acondicionado tradicional."
+                 data-keyphrase="aerotermia con suelo refrescante"
+                 data-readtime="9"
+                 data-date="Julio 2026">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">
                         Aerotermia y Climatización
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Julio 2026</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="aerotermia-con-suelo-refrescante-como-funciona-y-claves-para-el-verano/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="aerotermia-con-suelo-refrescante-como-funciona-y-claves-para-el-verano/index.html" class="focus:outline-none">
                         Aerotermia con suelo refrescante: confort en verano
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Descubre cómo funciona la aerotermia con suelo refrescante, cómo evitar condensaciones y por qué es la alternativa más eficiente al aire acondicionado tradicional.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 9 min de lectura</span>
-                <a href="aerotermia-con-suelo-refrescante-como-funciona-y-claves-para-el-verano/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Aerotermia con suelo refrescante: confort en verano">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 9 min de lectura
+                </span>
+                <a href="aerotermia-con-suelo-refrescante-como-funciona-y-claves-para-el-verano/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Aerotermia con suelo refrescante: confort en verano">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: baterias-para-placas-solares-cuando-compensa-instalarlas -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="solar"
+                 data-category-name="energía solar"
+                 data-title="baterías para placas solares: cuándo compensa instalarlas"
+                 data-summary="conoce cuándo es rentable instalar baterías para placas solares, cómo aprovechar los excedentes nocturnos y calcular el tiempo de amortización en tu hogar."
+                 data-keyphrase="baterías para placas solares"
+                 data-readtime="9"
+                 data-date="Julio 2026">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-sky-100 text-sky-800">
                         Energía Solar
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Julio 2026</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="baterias-para-placas-solares-cuando-compensa-instalarlas/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="baterias-para-placas-solares-cuando-compensa-instalarlas/index.html" class="focus:outline-none">
                         Baterías para placas solares: cuándo compensa instalarlas
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Conoce cuándo es rentable instalar baterías para placas solares, cómo aprovechar los excedentes nocturnos y calcular el tiempo de amortización en tu hogar.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 9 min de lectura</span>
-                <a href="baterias-para-placas-solares-cuando-compensa-instalarlas/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Baterías para placas solares: cuándo compensa instalarlas">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 9 min de lectura
+                </span>
+                <a href="baterias-para-placas-solares-cuando-compensa-instalarlas/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Baterías para placas solares: cuándo compensa instalarlas">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: como-proteger-la-instalacion-electrica-de-tu-casa-en-vacaciones -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="electricidad"
+                 data-category-name="electricidad y seguridad"
+                 data-title="proteger la instalación eléctrica en vacaciones"
+                 data-summary="aprende cómo proteger la instalación eléctrica de tu vivienda antes de irte de vacaciones para evitar averías, incendios, sobretensiones y consumo fantasma."
+                 data-keyphrase="proteger instalación eléctrica en vacaciones"
+                 data-readtime="8"
+                 data-date="Agosto 2026">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-blue-100 text-blue-800">
                         Electricidad y Seguridad
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Agosto 2026</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="como-proteger-la-instalacion-electrica-de-tu-casa-en-vacaciones/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="como-proteger-la-instalacion-electrica-de-tu-casa-en-vacaciones/index.html" class="focus:outline-none">
                         Proteger la instalación eléctrica en vacaciones
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Aprende cómo proteger la instalación eléctrica de tu vivienda antes de irte de vacaciones para evitar averías, incendios, sobretensiones y consumo fantasma.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 8 min de lectura</span>
-                <a href="como-proteger-la-instalacion-electrica-de-tu-casa-en-vacaciones/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Proteger la instalación eléctrica en vacaciones">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 8 min de lectura
+                </span>
+                <a href="como-proteger-la-instalacion-electrica-de-tu-casa-en-vacaciones/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Proteger la instalación eléctrica en vacaciones">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
             </div>
         </article>
         
-        <!-- POST CARD: como-maximizar-el-autoconsumo-solar-en-verano -->
-        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
-            <div class="p-8">
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="solar"
+                 data-category-name="energía solar"
+                 data-title="cómo maximizar el autoconsumo solar en verano"
+                 data-summary="descubre cómo aprovechar al máximo la producción solar en verano programando cargas, gestionando la climatización y optimizando la compensación de excedentes."
+                 data-keyphrase="maximizar autoconsumo solar en verano"
+                 data-readtime="9"
+                 data-date="Agosto 2026">
+            <div class="p-7 sm:p-8">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-sky-100 text-sky-800">
                         Energía Solar
                     </span>
                     <span class="text-slate-400 text-xs font-semibold">📅 Agosto 2026</span>
                 </div>
-                <h2 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
-                    <a href="como-maximizar-el-autoconsumo-solar-en-verano/index.html">
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="como-maximizar-el-autoconsumo-solar-en-verano/index.html" class="focus:outline-none">
                         Cómo maximizar el autoconsumo solar en verano
                     </a>
-                </h2>
-                <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
                     Descubre cómo aprovechar al máximo la producción solar en verano programando cargas, gestionando la climatización y optimizando la compensación de excedentes.
                 </p>
             </div>
-            <div class="px-8 pb-8 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span class="text-slate-400 text-xs font-medium">⏱️ 9 min de lectura</span>
-                <a href="como-maximizar-el-autoconsumo-solar-en-verano/index.html" class="text-emerald-600 font-extrabold text-sm inline-flex items-center gap-1 group-hover:translate-x-1 transition duration-200" aria-label="Leer artículo sobre Cómo maximizar el autoconsumo solar en verano">
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 9 min de lectura
+                </span>
+                <a href="como-maximizar-el-autoconsumo-solar-en-verano/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Cómo maximizar el autoconsumo solar en verano">
+                    <span>Leer Artículo</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+            </div>
+        </article>
+        
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="solar"
+                 data-category-name="energía solar"
+                 data-title="subvenciones para placas solares en cataluña 2026: guía y ayudas"
+                 data-summary="descubre las deducciones de irpf de hasta el 60%, bonificaciones de ibi e icio y ayudas next generation disponibles para instalar placas solares en cataluña."
+                 data-keyphrase="subvenciones placas solares cataluña"
+                 data-readtime="9"
+                 data-date="Septiembre 2026">
+            <div class="p-7 sm:p-8">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                    <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-sky-100 text-sky-800">
+                        Energía Solar
+                    </span>
+                    <span class="text-slate-400 text-xs font-semibold">📅 Septiembre 2026</span>
+                </div>
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="subvenciones-next-generation-placas-solares-cataluna/index.html" class="focus:outline-none">
+                        Subvenciones para Placas Solares en Cataluña 2026: Guía y Ayudas
+                    </a>
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
+                    Descubre las deducciones de IRPF de hasta el 60%, bonificaciones de IBI e ICIO y ayudas Next Generation disponibles para instalar placas solares en Cataluña.
+                </p>
+            </div>
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 9 min de lectura
+                </span>
+                <a href="subvenciones-next-generation-placas-solares-cataluna/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Subvenciones para Placas Solares en Cataluña 2026: Guía y Ayudas">
+                    <span>Leer Artículo</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+            </div>
+        </article>
+        
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="electricidad"
+                 data-category-name="electricidad y seguridad"
+                 data-title="instalación de cargador de coche eléctrico en casa"
+                 data-summary="guía para instalar un cargador de coche eléctrico en casa o comunidad: potencia necesaria, balanceo dinámico, normativa itc-bt-52 y ayudas del plan moves."
+                 data-keyphrase="cargador de coche eléctrico en casa"
+                 data-readtime="9"
+                 data-date="Septiembre 2026">
+            <div class="p-7 sm:p-8">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                    <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-blue-100 text-blue-800">
+                        Electricidad y Seguridad
+                    </span>
+                    <span class="text-slate-400 text-xs font-semibold">📅 Septiembre 2026</span>
+                </div>
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="cargador-de-coche-electrico-en-casa-guia-de-instalacion/index.html" class="focus:outline-none">
+                        Instalación de Cargador de Coche Eléctrico en Casa
+                    </a>
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
+                    Guía para instalar un cargador de coche eléctrico en casa o comunidad: potencia necesaria, balanceo dinámico, normativa ITC-BT-52 y ayudas del Plan MOVES.
+                </p>
+            </div>
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 9 min de lectura
+                </span>
+                <a href="cargador-de-coche-electrico-en-casa-guia-de-instalacion/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Instalación de Cargador de Coche Eléctrico en Casa">
+                    <span>Leer Artículo</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+            </div>
+        </article>
+        
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="aerotermia"
+                 data-category-name="aerotermia y climatización"
+                 data-title="aerotermia en comunidades de vecinos: beneficios y ahorro"
+                 data-summary="conoce cómo sustituir calderas comunitarias de gasoil o gas por aerotermia centralizada en edificios de cataluña, ahorrando hasta un 70% en gastos comunes."
+                 data-keyphrase="aerotermia para comunidades de vecinos"
+                 data-readtime="9"
+                 data-date="Octubre 2026">
+            <div class="p-7 sm:p-8">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                    <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">
+                        Aerotermia y Climatización
+                    </span>
+                    <span class="text-slate-400 text-xs font-semibold">📅 Octubre 2026</span>
+                </div>
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="aerotermia-para-comunidades-de-vecinos-beneficios-y-ahorro/index.html" class="focus:outline-none">
+                        Aerotermia en Comunidades de Vecinos: Beneficios y Ahorro
+                    </a>
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
+                    Conoce cómo sustituir calderas comunitarias de gasoil o gas por aerotermia centralizada en edificios de Cataluña, ahorrando hasta un 70% en gastos comunes.
+                </p>
+            </div>
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 9 min de lectura
+                </span>
+                <a href="aerotermia-para-comunidades-de-vecinos-beneficios-y-ahorro/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Aerotermia en Comunidades de Vecinos: Beneficios y Ahorro">
+                    <span>Leer Artículo</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+            </div>
+        </article>
+        
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="eficiencia"
+                 data-category-name="eficiencia energética"
+                 data-title="certificación energética de viviendas: cómo mejorar la letra"
+                 data-summary="aprende cómo mejorar la calificación energética de tu vivienda de la letra e o f a la a o b mediante aerotermia, placas solares y aislamiento en cataluña."
+                 data-keyphrase="mejorar la certificación energética de una vivienda"
+                 data-readtime="8"
+                 data-date="Octubre 2026">
+            <div class="p-7 sm:p-8">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                    <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">
+                        Eficiencia Energética
+                    </span>
+                    <span class="text-slate-400 text-xs font-semibold">📅 Octubre 2026</span>
+                </div>
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="certificacion-energetica-de-viviendas-como-mejorar-la-letra/index.html" class="focus:outline-none">
+                        Certificación Energética de Viviendas: Cómo Mejorar la Letra
+                    </a>
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
+                    Aprende cómo mejorar la calificación energética de tu vivienda de la letra E o F a la A o B mediante aerotermia, placas solares y aislamiento en Cataluña.
+                </p>
+            </div>
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 8 min de lectura
+                </span>
+                <a href="certificacion-energetica-de-viviendas-como-mejorar-la-letra/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Certificación Energética de Viviendas: Cómo Mejorar la Letra">
+                    <span>Leer Artículo</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+            </div>
+        </article>
+        
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="electricidad"
+                 data-category-name="electricidad y seguridad"
+                 data-title="diferenciales superinmunizados: por qué evitan apagones"
+                 data-summary="descubre qué es un interruptor diferencial superinmunizado clase a, por qué salta con ordenadores e inversores solares y cómo protege tu instalación eléctrica."
+                 data-keyphrase="diferenciales superinmunizados"
+                 data-readtime="8"
+                 data-date="Noviembre 2026">
+            <div class="p-7 sm:p-8">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                    <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-blue-100 text-blue-800">
+                        Electricidad y Seguridad
+                    </span>
+                    <span class="text-slate-400 text-xs font-semibold">📅 Noviembre 2026</span>
+                </div>
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="diferenciales-superinmunizados-por-que-los-necesitas-en-casa/index.html" class="focus:outline-none">
+                        Diferenciales Superinmunizados: Por Qué Evitan Apagones
+                    </a>
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
+                    Descubre qué es un interruptor diferencial superinmunizado clase A, por qué salta con ordenadores e inversores solares y cómo protege tu instalación eléctrica.
+                </p>
+            </div>
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 8 min de lectura
+                </span>
+                <a href="diferenciales-superinmunizados-por-que-los-necesitas-en-casa/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Diferenciales Superinmunizados: Por Qué Evitan Apagones">
+                    <span>Leer Artículo</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+            </div>
+        </article>
+        
+        <!-- CARD ARTÍCULO -->
+        <article class="post-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group focus-within:ring-2 focus-within:ring-emerald-400"
+                 data-category="solar"
+                 data-category-name="energía solar"
+                 data-title="legalización de instalaciones fotovoltaicas en cataluña: trámites"
+                 data-summary="guía paso a paso para legalizar tu instalación solar en cataluña: inscripción en el rac, boletín eléctrico cie, compensación de excedentes y trámites de distribuidora."
+                 data-keyphrase="legalización de instalaciones fotovoltaicas en cataluña"
+                 data-readtime="9"
+                 data-date="Noviembre 2026">
+            <div class="p-7 sm:p-8">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                    <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-sky-100 text-sky-800">
+                        Energía Solar
+                    </span>
+                    <span class="text-slate-400 text-xs font-semibold">📅 Noviembre 2026</span>
+                </div>
+                <h3 class="text-xl font-black text-slate-950 mb-3 group-hover:text-emerald-600 transition leading-snug">
+                    <a href="legalizacion-de-instalaciones-fotovoltaicas-en-cataluna/index.html" class="focus:outline-none">
+                        Legalización de Instalaciones Fotovoltaicas en Cataluña: Trámites
+                    </a>
+                </h3>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 line-clamp-3">
+                    Guía paso a paso para legalizar tu instalación solar en Cataluña: inscripción en el RAC, boletín eléctrico CIE, compensación de excedentes y trámites de distribuidora.
+                </p>
+            </div>
+            <div class="px-7 sm:p-8 pb-7 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50/50">
+                <span class="text-slate-500 text-xs font-medium flex items-center gap-1">
+                    ⏱️ 9 min de lectura
+                </span>
+                <a href="legalizacion-de-instalaciones-fotovoltaicas-en-cataluna/index.html" 
+                   class="text-emerald-700 font-extrabold text-sm inline-flex items-center gap-1 group-hover:text-emerald-600 group-hover:translate-x-1 transition duration-200 focus:outline-none" 
+                   aria-label="Leer artículo sobre Legalización de Instalaciones Fotovoltaicas en Cataluña: Trámites">
                     <span>Leer Artículo</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                 </a>
@@ -769,15 +1425,35 @@
         </article>
         
                 </div>
+
+                <!-- ESTADO VACÍO (NO RESULTS ENCONTRADOS) -->
+                <div id="empty-state" class="hidden text-center py-20 bg-white rounded-3xl border border-slate-200 shadow-sm p-8 max-w-xl mx-auto my-8">
+                    <div class="w-20 h-20 rounded-full bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-6 text-3xl font-black">
+                        🔍
+                    </div>
+                    <h3 class="text-2xl font-black text-slate-950 mb-3">No se encontraron artículos</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        No hemos encontrado ningún artículo que coincida con tu búsqueda. Prueba con otros términos como <em>aerotermia</em>, <em>baterías</em>, <em>placas solares</em> o <em>subvenciones</em>.
+                    </p>
+                    <button type="button" 
+                            id="btn-reset-filters" 
+                            class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-3 rounded-xl shadow transition focus:ring-2 focus:ring-emerald-400">
+                        Restablecer todos los filtros
+                    </button>
+                </div>
+
             </div>
         </section>
 
-        <!-- BANNER DE CONTACTO INFERIOR -->
+        <!-- BANNER DE CONSULTORÍA ENERGÉTICA GRATUITA -->
         <section class="py-16 bg-slate-900 text-white border-t border-slate-800">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
-                <h3 class="text-3xl font-black text-white">¿Tienes un proyecto de climatización o placas solares en mente?</h3>
-                <p class="text-slate-300 max-w-2xl mx-auto text-base">
-                    Pide presupuesto sin compromiso. Nuestros técnicos instaladores autorizados estudian tu vivienda o negocio para ofrecerte la máxima rentabilidad y ahorro garantizado.
+                <span class="px-3 py-1 bg-emerald-500/10 text-emerald-400 text-xs font-bold rounded-full border border-emerald-500/30 uppercase tracking-wide">
+                    Estudio Personalizado en Cataluña
+                </span>
+                <h3 class="text-3xl sm:text-4xl font-black text-white">¿Quieres calcular el ahorro exacto para tu vivienda o negocio?</h3>
+                <p class="text-slate-300 max-w-2xl mx-auto text-base leading-relaxed">
+                    Nuestros instaladores autorizados analizan tus facturas eléctricas, la orientación del tejado y la demanda de calefacción para diseñar la solución más rentable y con subvenciones tramitadas.
                 </p>
                 <div class="pt-4 flex justify-center gap-4 flex-wrap">
                     <a href="contacto.html" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-8 py-4 rounded-xl shadow-lg transition">Solicitar Estudio Gratuito</a>
@@ -785,6 +1461,7 @@
                 </div>
             </div>
         </section>
+
     </main>
 
     <!-- FOOTER REPLICADO EXACTO DE XISPASCAT.COM CON PALETA CORPORATIVA -->
@@ -875,6 +1552,143 @@
 
         </div>
     </footer>
+
+    <!-- SCRIPT DE FILTRADO Y BÚSQUEDA INTERACTIVA EN TIEMPO REAL -->
+    <script>
+        (function() {
+            const searchInput = document.getElementById('blog-search-input');
+            const clearBtn = document.getElementById('btn-clear-search');
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const sortSelect = document.getElementById('sort-select');
+            const postsGrid = document.getElementById('posts-grid');
+            const emptyState = document.getElementById('empty-state');
+            const resultsCount = document.getElementById('results-count');
+            const resetBtn = document.getElementById('btn-reset-filters');
+            
+            let allCards = Array.from(document.querySelectorAll('.post-card'));
+            let currentCategory = 'todos';
+            let currentSearchTerm = '';
+            let currentSort = 'recent';
+
+            // Filtrar y actualizar interfaz
+            function filterPosts() {
+                let visibleCount = 0;
+                const term = currentSearchTerm.trim().toLowerCase();
+
+                allCards.forEach(card => {
+                    const cardCategory = card.getAttribute('data-category') || '';
+                    const title = card.getAttribute('data-title') || '';
+                    const summary = card.getAttribute('data-summary') || '';
+                    const keyphrase = card.getAttribute('data-keyphrase') || '';
+                    const categoryName = card.getAttribute('data-category-name') || '';
+
+                    const matchesCategory = (currentCategory === 'todos' || cardCategory === currentCategory);
+                    const matchesSearch = !term || 
+                                          title.includes(term) || 
+                                          summary.includes(term) || 
+                                          keyphrase.includes(term) || 
+                                          categoryName.includes(term);
+
+                    if (matchesCategory && matchesSearch) {
+                        card.classList.remove('hidden-card');
+                        visibleCount++;
+                    } else {
+                        card.classList.add('hidden-card');
+                    }
+                });
+
+                // Mostrar/Ocultar Empty State
+                if (visibleCount === 0) {
+                    postsGrid.classList.add('hidden');
+                    emptyState.classList.remove('hidden');
+                } else {
+                    postsGrid.classList.remove('hidden');
+                    emptyState.classList.add('hidden');
+                }
+
+                // Actualizar texto accesible aria-live
+                resultsCount.textContent = `Mostrando ${visibleCount} artículo${visibleCount !== 1 ? 's' : ''}`;
+            }
+
+            // Ordenar artículos
+            function sortPosts() {
+                const sortValue = sortSelect.value;
+                const sorted = [...allCards].sort((a, b) => {
+                    if (sortValue === 'readtime-asc') {
+                        return parseInt(a.getAttribute('data-readtime')) - parseInt(b.getAttribute('data-readtime'));
+                    } else if (sortValue === 'readtime-desc') {
+                        return parseInt(b.getAttribute('data-readtime')) - parseInt(a.getAttribute('data-readtime'));
+                    } else if (sortValue === 'oldest') {
+                        return allCards.indexOf(a) - allCards.indexOf(b);
+                    } else {
+                        // Recent default (orden inverso inicial)
+                        return allCards.indexOf(a) - allCards.indexOf(b);
+                    }
+                });
+
+                sorted.forEach(card => postsGrid.appendChild(card));
+            }
+
+            // Event Listeners Búsqueda
+            searchInput.addEventListener('input', function() {
+                currentSearchTerm = this.value;
+                clearBtn.classList.toggle('hidden', !this.value);
+                filterPosts();
+            });
+
+            clearBtn.addEventListener('click', function() {
+                searchInput.value = '';
+                currentSearchTerm = '';
+                this.classList.add('hidden');
+                searchInput.focus();
+                filterPosts();
+            });
+
+            // Event Listeners Filtros de Categoría
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    filterBtns.forEach(b => {
+                        b.classList.remove('active', 'bg-emerald-600', 'text-white', 'border-emerald-600');
+                        b.classList.add('bg-slate-100', 'text-slate-700', 'border-slate-200');
+                        b.setAttribute('aria-pressed', 'false');
+                    });
+
+                    this.classList.add('active', 'bg-emerald-600', 'text-white', 'border-emerald-600');
+                    this.classList.remove('bg-slate-100', 'text-slate-700', 'border-slate-200');
+                    this.setAttribute('aria-pressed', 'true');
+
+                    currentCategory = this.getAttribute('data-category');
+                    filterPosts();
+                });
+            });
+
+            // Event Listener Ordenación
+            sortSelect.addEventListener('change', function() {
+                sortPosts();
+                filterPosts();
+            });
+
+            // Resetear Filtros
+            resetBtn.addEventListener('click', function() {
+                searchInput.value = '';
+                currentSearchTerm = '';
+                clearBtn.classList.add('hidden');
+                
+                const btnTodos = document.querySelector('.filter-btn[data-category="todos"]');
+                if (btnTodos) btnTodos.click();
+            });
+
+            // Atajo de teclado (tecla / o Ctrl+K para buscar)
+            document.addEventListener('keydown', function(e) {
+                if ((e.key === '/' || (e.ctrlKey && e.key === 'k')) && document.activeElement !== searchInput) {
+                    e.preventDefault();
+                    searchInput.focus();
+                }
+            });
+
+        })();
+    </script>
+
     <!-- PLUGIN MULTIDIOMA FLOTANTE -->
     <script src="i18n.js"></script>
 </body>
